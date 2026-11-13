@@ -6,7 +6,7 @@ const resources = {
   en: {
     translation: {
       nav: {
-        about: "Profile",
+        about: "About",
         experience: "Experience",
         education: "Education",
         projects: "Solutions",
@@ -15,13 +15,18 @@ const resources = {
         contact: "Contact",
       },
       hero: {
-        title: "Hello World! I'm ",
-        subtitle: "Software Architect | Senior Tech Lead | AI Engineer",
+        status: "Open to opportunities · Remote in Spain",
+        headline: "Senior Backend Engineer & Tech Lead",
+        lead: "I modernize critical financial systems, from legacy to scalable platforms. I bridge business and technology, and apply AI where it adds real value, helping teams ship faster and better.",
+        location: "Gandía, Spain",
+        sticker: "{{years}} years of experience",
+        download_cv: "Download CV",
+        cv_href: "/cv/Alvaro-Maldonado-CV-EN.pdf",
         contact_button: "Let's talk",
       },
       about: {
         location: "Spain",
-        title: "Career & Strategic Vision",
+        title: "About",
         cards: [
           {
             number: "01",
@@ -509,7 +514,7 @@ const resources = {
   es: {
     translation: {
       nav: {
-        about: "Perfil",
+        about: "Sobre mí",
         experience: "Trayectoria",
         education: "Formación",
         projects: "Soluciones",
@@ -518,13 +523,18 @@ const resources = {
         contact: "Contacto",
       },
       hero: {
-        title: "¡Hola Mundo! Soy ",
-        subtitle: "Arquitecto de Software | Líder Técnico Senior | Ingeniero de IA",
+        status: "Abierto a oportunidades · Remoto en España",
+        headline: "Senior Backend Engineer & Tech Lead",
+        lead: "Llevo sistemas financieros del legacy a plataformas modernas y escalables. Alineo negocio y tecnología, y aplico IA donde aporta valor real para que el equipo entregue más y mejor.",
+        location: "Gandía, España",
+        sticker: "{{years}} años de experiencia",
+        download_cv: "Descargar CV",
+        cv_href: "/cv/Alvaro-Maldonado-CV-ES.pdf",
         contact_button: "Hablemos",
       },
       about: {
         location: "España",
-        title: "Trayectoria y Visión Estratégica",
+        title: "Sobre mí",
         cards: [
           {
             number: "01",
