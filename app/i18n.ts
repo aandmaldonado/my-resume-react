@@ -17,6 +17,7 @@ const resources = {
       hero: {
         status: "Open to opportunities · Remote in Spain",
         headline: "Senior Backend Engineer & Tech Lead",
+        chips: ["Java", "Spring Boot", "Hexagonal Architecture", "Domain-Driven Design", "Spec-Driven Development"],
         lead: "I modernize critical financial systems, from legacy to scalable platforms. I bridge business and technology, and apply AI where it adds real value, helping teams ship faster and better.",
         location: "Gandía, Spain",
         sticker: "{{years}} years of experience",
@@ -25,23 +26,27 @@ const resources = {
         contact_button: "Let's talk",
       },
       about: {
-        location: "Spain",
         title: "About",
+        intro: "I started as a software engineer in Chile, and over {{years}} years I have worked across retail, HR, legal, AI and robotics and, above all, banking and payments. That mix taught me to understand the business before touching the code. I now live in Gandía and modernize critical financial systems, leading teams and using AI where it really adds up.",
+        languages: ["Spanish · native", "English · B2"],
         cards: [
           {
-            number: "01",
-            title: "Product DNA",
-            description: "Software Engineer by training, Product Engineer by mindset. With +15 years of evolution from Dev to CTO, my approach is not about 'writing code', but understanding the why behind a challenge before engineering the how."
+            icon: "layers",
+            title: "Modernization with judgment",
+            description: "I take systems from legacy to clean architectures (DDD, hexagonal, microservices) with quality built in: Clean Code, shift-left testing, and CI/CD.",
+            proof: "Payment core of 500,000 tx/day, −45% critical incidents."
           },
           {
-            number: "02",
-            title: "Strategic Bridge",
-            description: "Specialist in closing the gap between business objectives and technical execution. My value is not only in architecture, but in the technical leadership that ensures technology is a growth driver, not a bottleneck."
+            icon: "handshake",
+            title: "Bridge between business and technology",
+            description: "I translate business goals into technical decisions and coordinate areas, vendors, and teams so the change reaches production.",
+            proof: "Legal engine of 10,000 documents/month: from 48 h to 3 s."
           },
           {
-            number: "03",
-            title: "AI with Purpose",
-            description: "I don't see AI as a trend, but as the definitive tool for solving complex problems. I design Intelligent Systems architectures under the 'Human-in-the-loop' philosophy, always prioritizing real and measurable impact."
+            icon: "brain",
+            title: "AI where it adds value",
+            description: "I don't apply it to everything. I bring it into the stages of the development cycle where it speeds the team up, always with human oversight and measurable impact.",
+            proof: "−30% cycle time with Spec-Driven Development."
           }
         ],
       },
@@ -525,6 +530,7 @@ const resources = {
       hero: {
         status: "Abierto a oportunidades · Remoto en España",
         headline: "Senior Backend Engineer & Tech Lead",
+        chips: ["Java", "Spring Boot", "Arquitectura Hexagonal", "Domain-Driven Design", "Spec-Driven Development"],
         lead: "Llevo sistemas financieros del legacy a plataformas modernas y escalables. Alineo negocio y tecnología, y aplico IA donde aporta valor real para que el equipo entregue más y mejor.",
         location: "Gandía, España",
         sticker: "{{years}} años de experiencia",
@@ -533,23 +539,27 @@ const resources = {
         contact_button: "Hablemos",
       },
       about: {
-        location: "España",
         title: "Sobre mí",
+        intro: "Empecé como ingeniero de software en Chile y en {{years}} años he pasado por retail, RR. HH., legal, IA y robótica y, sobre todo, banca y pagos. Esa mezcla me enseñó a entender el negocio antes de tocar el código. Hoy vivo en Gandía y me dedico a modernizar sistemas financieros críticos, liderando equipos y usando la IA donde de verdad suma.",
+        languages: ["Español · nativo", "Inglés · B2"],
         cards: [
           {
-            number: "01",
-            title: "ADN de Producto",
-            description: "Ingeniero de Software de formación, Product Engineer de mentalidad. Con +15 años de evolución desde Dev hasta CTO, mi enfoque no es 'picar código', sino entender el porqué de un desafío antes de diseñar el cómo técnico."
+            icon: "layers",
+            title: "Modernización con criterio",
+            description: "Saco sistemas del legacy a arquitecturas limpias (DDD, hexagonal, microservicios) con calidad de serie: Clean Code, shift-left testing y CI/CD.",
+            proof: "Core de pagos de 500.000 tx/día, −45 % de incidentes críticos."
           },
           {
-            number: "02",
-            title: "Puente Estratégico",
-            description: "Especialista en cerrar la brecha entre los objetivos de negocio y la ejecución técnica. Mi valor no está solo en la arquitectura, sino en el liderazgo técnico que garantiza que la tecnología sea un motor de escala, no un freno."
+            icon: "handshake",
+            title: "Puente entre negocio y tecnología",
+            description: "Traduzco objetivos de negocio en decisiones técnicas y coordino áreas, proveedores y equipos para que el cambio llegue a producción.",
+            proof: "Motor legal de 10.000 documentos/mes: de 48 h a 3 s."
           },
           {
-            number: "03",
-            title: "IA con Propósito",
-            description: "No veo la IA como una tendencia, sino como la herramienta definitiva para resolver problemas complejos. Diseño arquitecturas de Sistemas Inteligentes bajo la filosofía 'Human-in-the-loop', priorizando siempre el impacto real y medible."
+            icon: "brain",
+            title: "IA donde aporta valor",
+            description: "No la aplico a todo. La integro en las fases del ciclo de desarrollo donde acelera al equipo, siempre con supervisión humana y con impacto medible.",
+            proof: "−30 % de cycle time con Spec-Driven Development."
           }
         ],
       },

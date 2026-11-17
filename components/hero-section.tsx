@@ -14,16 +14,9 @@ const SOCIALS = [
 
 const EXPERIENCE_START_YEAR = 2010
 
-const HERO_CHIPS = [
-  "Java",
-  "Spring Boot",
-  "Hexagonal & DDD",
-  "EDA",
-  "Spec-Driven Development",
-] as const
-
 export default function HeroSection() {
   const { t } = useTranslation()
+  const chips = t("hero.chips", { returnObjects: true }) as string[]
   const yearsOfExperience = new Date().getFullYear() - EXPERIENCE_START_YEAR
 
   const scrollToSection = (sectionId: string) => {
@@ -54,7 +47,7 @@ export default function HeroSection() {
           </p>
 
           <ul className="mt-4 flex w-full max-w-xl flex-wrap justify-center gap-2 md:justify-start">
-            {HERO_CHIPS.map((chip) => (
+            {chips.map((chip) => (
               <li
                 key={chip}
                 className="rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-xs font-medium text-cyan-100"
