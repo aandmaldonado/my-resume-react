@@ -63,14 +63,16 @@ const resources = {
             logo: "/exp/inadvance.jpeg",
             industry: "Banking",
             achievements: [
-              "Led the modernization of the payment core, managing distributed microservices architectures with Java and Spring Boot to support 500,000 daily transactions with zero downtime.",
-              "Reduced critical incidents by 45% by defining and enforcing quality standards, CI/CD pipelines, and Shift-Left testing, bolstering software reliability and security.",
-              "Aligned business objectives with technical execution, translating complex financial requirements into scalable, secure, and fully monitored architectures under robust design principles.",
-              "Decreased cycle time by 30% and guaranteed cloud service interoperability by adopting Spec-Driven Development (SDD) alongside AI-assisted backend engineering practices."
+              "Contributed to BCI's credit card core migration from Nexus to Minsait (150+ features), from end-to-end analysis through to production.",
+              "Turned complex financial requirements into Java/Spring Boot microservices using DDD and hexagonal architecture, integrating the new vendor's APIs.",
+              "Safeguarded quality before every release with shift-left testing (unit tests, SonarQube, Veracode) and CI/CD.",
+              "Championed Spec-Driven Development with AI (GitHub Copilot, Gemini, Antigravity) on my own initiative, speeding up my delivery by around 30%.",
+              "Automated the workflow with MCPs (Jira, Confluence, GitHub) and custom skills covering E2E analysis, specs, development, testing and solution documentation."
             ],
             stack: [
               "Java",
               "Spring Boot",
+              "JPA/Hibernate",
               "PostgreSQL",
               "MongoDB",
               "GitHub Copilot",
@@ -103,14 +105,14 @@ const resources = {
             logo: "/exp/imagemaker.jpeg",
             industry: "Banking",
             achievements: [
-              "Architected an AI-driven Legal Engine processing 10,000 monthly documents, slashing operational response times from 48 hours to 3 seconds through a cloud-native architecture.",
-              "Accelerated product delivery and reduced technical debt by 30% by orchestrating the transition to scalable microservices with fully automated CI/CD pipelines.",
-              "Safeguarded business continuity across critical systems, decreasing downtime by 60% through the implementation of advanced observability and proactive monitoring strategies.",
-              "Led the strategic alignment between engineering and business stakeholders, translating complex requirements into technical roadmaps that ensured the successful adoption of the new cloud architecture."
+              "Evaluated AWS, GCP, Azure and OCI AI services (OCR and document extraction) through PoCs to automate legal document analysis for Banco de Chile's SME clients.",
+              "Automated product recommendations from legal documents using AWS AI services integrated into Java, cutting analysis time from 48 hours to 3 seconds.",
+              "Built Java/Spring Boot microservices with shift-left testing and CI/CD deployments."
             ],
             stack: [
               "Java",
               "Spring Boot",
+              "JPA/Hibernate",
               "Oracle DB",
               "Python",
               "FastAPI",
@@ -141,10 +143,9 @@ const resources = {
             logo: "/exp/falabella.jpeg",
             industry: "HR",
             achievements: [
-              "Led the technical modernization of the corporate attendance system for 50,000+ employees across LATAM, cutting technical debt by 35% with Java, Spring Boot, and microservices.",
-              "Delivered high availability with zero operational outages for 50,000+ active users through a decoupled transactional core built on Domain-Driven Design (DDD).",
-              "Eliminated all data inconsistencies between the core system and external SaaS ecosystem by enabling real-time sync via a distributed event bus (Apache Kafka, GCP Pub/Sub) under an Event-Driven Architecture (EDA).",
-              "Standardized corporate SaaS integrations, accelerating time-to-market by 30% while strengthening interoperability and integration security."
+              "Led the migration of the corporate attendance system (50,000+ employees across LATAM), decoupling its data from the legacy system and integrating it with an external vendor's SaaS.",
+              "Analyzed the legacy system to map dependencies and define the data decoupling strategy, ensuring service continuity throughout the migration.",
+              "Designed the integration with hexagonal architecture, DDD and event-driven design (Kafka, GCP Pub/Sub) to asynchronously sync employee data and work schedules."
             ],
             stack: [
               "Java",
@@ -172,11 +173,10 @@ const resources = {
             logo: "/exp/neurogenesis.jpeg",
             industry: "AI",
             achievements: [
-              "Orchestrated the foundational technical strategy, transforming academic research into a scalable commercial product that successfully validated the business model.",
-              "Built a strategic Data Moat by engineering an automated pipeline to curate raw images and videos, structuring a proprietary dataset of 10,000+ records for the computer vision system.",
-              "Engineered the core Artificial Intelligence engine (AcuaMattic) by training a CNN model that achieved 92% accuracy, enabling the product's successful commercial launch.",
-              "Scaled production infrastructure by designing and implementing cloud-native MLOps architectures on AWS, guaranteeing high availability for AI models.",
-              "Directed a 50-person multidisciplinary team to deliver a portfolio of 7 AI and DevOps projects, optimizing resource allocation and accelerating time-to-market."
+              "Built a proprietary ornamental fish dataset for the computer vision system, using a curation pipeline for raw images and video, since no public dataset existed.",
+              "Developed a 30-species CNN classifier with 92% accuracy, validated in a pilot.",
+              "Prototyped training and inference on AWS (SageMaker, Rekognition) to assess the path to production.",
+              "Led 7 AI and DevOps projects delivered by 50+ master's students, setting technical guidelines and overseeing execution."
             ],
             stack: [
               "Python",
@@ -207,14 +207,15 @@ const resources = {
             logo: "/exp/nttdata.jpeg",
             industry: "Banking",
             achievements: [
-              "Architected a high-availability transactional core, successfully processing 1M+ daily operations in Java and Spring Boot environments to support business scale.",
-              "Safeguarded the technical delivery lifecycle, slashing critical vulnerabilities by 50% through the enforcement of strict compliance standards including OWASP and PCI.",
-              "Accelerated the adoption of DevSecOps (Shift-Left) practices, automating secure code reviews within CI/CD pipelines by integrating Fortify and Kiuwan.",
-              "Led the modernization of the legacy ecosystem, orchestrating the strategic migration from monolithic applications to decoupled microservices architectures."
+              "Developed, as part of a team, Transbank's Webpay transaction reversal system (Java/Spring Boot), handling 1M+ operations per day.",
+              "Cut critical vulnerabilities by nearly 50% by applying OWASP and PCI-DSS practices, with secure code analysis (Fortify, Kiuwan) before every delivery.",
+              "Participated in the migration from monoliths to microservices and became the system's go-to technical reference until the project closed."
             ],
             stack: [
               "Java",
               "Spring Boot",
+              "Spring Batch",
+              "JPA/Hibernate",
               "JUnit",
               "Mockito",
               "Oracle DB",
@@ -235,9 +236,9 @@ const resources = {
             logo: "/exp/falabella.jpeg",
             industry: "HR",
             achievements: [
-              "Led the evolution and integration of critical corporate technology solutions to unify internal operations and improve efficiency across the ecosystem.",
-              "Evolved and scaled corporate Human Resources management, directly impacting operations for more than 50,000 employees through continuous optimization and new critical modules for the Personnel and Compensation System.",
-              "Aligned business needs with technical execution, leading requirements gathering and translating non-technical stakeholder demands into viable software solutions."
+              "Built new modules and enhancements for the corporate HR and payroll system used by more than 50,000 employees.",
+              "Integrated internal HR applications with other corporate systems so day-to-day work ran through one set of tools.",
+              "Worked with business users to capture requirements and turn them into specifications and shipped features."
             ],
             stack: [
               "Java",
@@ -257,9 +258,9 @@ const resources = {
             logo: "/exp/nttdata.jpeg",
             industry: "Telecom",
             achievements: [
-              "Developed and integrated core components for large-scale telecommunications projects, ensuring transactional quality and performance of customer-facing platforms.",
-              "Guaranteed the migration of critical services on Movistar Chile's high-traffic portal, keeping operations continuous in a 24/7 high-concurrency environment through robust backend and frontend services.",
-              "Increased user autonomy for self-service operations by building and deploying transactional features that reduced the load on traditional service channels."
+              "Built backend components for large-scale telecom projects.",
+              "Helped migrate services on Movistar Chile's private customer portal, a high-traffic system that stayed available around the clock with no downtime.",
+              "Built self-service features so customers could handle routine requests online, taking pressure off the support channels."
             ],
             stack: [
               "Java",
@@ -644,14 +645,16 @@ const resources = {
             logo: "/exp/inadvance.jpeg",
             industry: "Banca",
             achievements: [
-              "Lidero la modernización del núcleo de pagos, gestionando arquitecturas distribuidas basadas en microservicios con Java y Spring Boot que soportan 500.000 transacciones diarias sin interrupciones.",
-              "Reduje un 45% los incidentes críticos al definir y aplicar estándares de calidad, pipelines de CI/CD y pruebas Shift-Left, reforzando la fiabilidad y la seguridad del software.",
-              "Alineé los objetivos de negocio con la ejecución técnica mediante Domain-Driven Design (DDD), traduciendo requisitos financieros complejos en arquitecturas escalables, seguras y monitorizadas.",
-              "Reduje un 30% el cycle time y garanticé la interoperabilidad de servicios en la nube mediante Spec-Driven Development (SDD) y buenas prácticas de ingeniería backend asistida por IA."
+              "Participé en la migración del core de tarjetas de crédito de BCI de Nexus a Minsait (más de 150 funcionalidades), desde el análisis E2E hasta producción.",
+              "Traduje requisitos financieros complejos a microservicios Java/Spring Boot con DDD y arquitectura hexagonal, integrando las APIs del nuevo proveedor.",
+              "Aseguré la calidad antes de cada despliegue con shift-left testing (tests unitarios, SonarQube, Veracode) y CI/CD.",
+              "Impulsé por iniciativa propia el Spec-Driven Development con IA (GitHub Copilot, Gemini, Antigravity), acelerando mis entregas en torno a un 30%.",
+              "Automaticé el ciclo con MCPs (Jira, Confluence, GitHub) y skills propias: análisis E2E, spec, desarrollo, tests y documentación de la solución."
             ],
             stack: [
               "Java",
               "Spring Boot",
+              "JPA/Hibernate",
               "PostgreSQL",
               "MongoDB",
               "GitHub Copilot",
@@ -684,14 +687,14 @@ const resources = {
             logo: "/exp/imagemaker.jpeg",
             industry: "Banca",
             achievements: [
-              "Diseñé un Motor de IA para análisis legal que procesa 10.000 documentos mensuales, reduciendo los tiempos de respuesta operativos de 48 horas a 3 segundos bajo una arquitectura cloud-native.",
-              "Aceleré el despliegue de producto y reduje la deuda técnica en un 30% al orquestar la transición hacia microservicios escalables con pipelines de CI/CD totalmente automatizados.",
-              "Blindé la continuidad del negocio en sistemas críticos, disminuyendo el downtime un 60% mediante la implementación de estrategias avanzadas de observabilidad y monitorización proactiva.",
-              "Lideré la alineación estratégica entre el equipo de ingeniería y los stakeholders de negocio, traduciendo requerimientos complejos en roadmaps técnicos que aseguraron la adopción exitosa de la nueva arquitectura cloud."
+              "Evalué mediante PoCs los servicios de IA de AWS, GCP, Azure y OCI (OCR y extracción de documentos) para automatizar el análisis legal de documentos de clientes pyme de Banco de Chile.",
+              "Automaticé la recomendación de productos a partir de documentos legales con servicios de IA de AWS integrados en Java, y reduje el análisis de 48 horas a 3 segundos.",
+              "Desarrollé microservicios Java/Spring Boot con shift-left testing y despliegues CI/CD."
             ],
             stack: [
               "Java",
               "Spring Boot",
+              "JPA/Hibernate",
               "Oracle DB",
               "Python",
               "FastAPI",
@@ -722,10 +725,9 @@ const resources = {
             logo: "/exp/falabella.jpeg",
             industry: "RRHH",
             achievements: [
-              "Dirigí la modernización tecnológica del sistema de asistencia corporativo para +50.000 empleados en LATAM, logrando una reducción del 35% en la deuda técnica con Java, Spring Boot y microservicios.",
-              "Garanticé alta disponibilidad sin caídas operativas para +50.000 usuarios activos mediante un núcleo transaccional desacoplado basado en Domain-Driven Design (DDD).",
-              "Eliminé al 100% las inconsistencias de datos entre el sistema core y el ecosistema SaaS externo, logrando sincronización en tiempo real con un bus de eventos distribuido (Apache Kafka, GCP Pub/Sub) bajo arquitectura Event-Driven (EDA).",
-              "Estandaricé la integración de ecosistemas SaaS a nivel corporativo, acelerando el time-to-market un 30% y reforzando la interoperabilidad y la seguridad en las integraciones."
+              "Lideré la migración del sistema de asistencia corporativo (más de 50.000 empleados en LATAM), desacoplando sus datos del legacy e integrándolo con el SaaS de un proveedor externo.",
+              "Analicé el legacy para identificar dependencias y definir la estrategia de desacople de datos, garantizando la continuidad del servicio durante la migración.",
+              "Diseñé la integración con arquitectura hexagonal, DDD y Event-Driven (Kafka, GCP Pub/Sub) para sincronizar de forma asíncrona los datos de empleados y sus planificaciones."
             ],
             stack: [
               "Java",
@@ -753,11 +755,10 @@ const resources = {
             logo: "/exp/neurogenesis.jpeg",
             industry: "IA",
             achievements: [
-              "Orquesté la estrategia tecnológica fundacional, transformando investigación académica en un producto comercial escalable que validó el modelo de negocio de la compañía.",
-              "Construí una ventaja competitiva (Data Moat) mediante el diseño de un pipeline automatizado para curar imágenes y videos crudos, estructurando un dataset propietario de +10.000 registros para el sistema de visión artificial.",
-              "Desarrollé el motor principal de Inteligencia Artificial (AcuaMattic) entrenando un modelo CNN que alcanzó un 92% de precisión, viabilizando el lanzamiento comercial del producto.",
-              "Escale la infraestructura de producción al diseñar e implementar arquitecturas MLOps cloud-native sobre AWS, garantizando la alta disponibilidad de los modelos.",
-              "Dirigí un equipo multidisciplinar de 50 profesionales en la ejecución de un portafolio de 7 proyectos de IA y DevOps, optimizando los recursos y acelerando el time-to-market."
+              "Construí, con un pipeline de curación de imágenes y vídeos crudos, un dataset propio de peces ornamentales para el sistema de visión artificial, ya que no existía ninguno público.",
+              "Desarrollé un clasificador CNN de 30 especies con un 92% de precisión, validado en piloto.",
+              "Prototipé el entrenamiento y la inferencia en AWS (SageMaker, Rekognition) para evaluar el paso a producción.",
+              "Dirigí 7 proyectos de IA y DevOps desarrollados por más de 50 alumnos de máster, definiendo las directrices técnicas y supervisando la ejecución."
             ],
             stack: [
               "Python",
@@ -788,14 +789,15 @@ const resources = {
             logo: "/exp/nttdata.jpeg",
             industry: "Banca",
             achievements: [
-              "Arquitecté un núcleo transaccional de alta disponibilidad, soportando con éxito el procesamiento de +1 millón de operaciones diarias en entornos Java y Spring Boot para escalar el negocio.",
-              "Blindé la seguridad del delivery técnico, reduciendo las vulnerabilidades críticas en un 50% al auditar e implementar estrictos estándares normativos como OWASP y PCI.",
-              "Aceleré la adopción de prácticas DevSecOps (Shift-Left), automatizando la revisión de código seguro en los pipelines de CI/CD mediante la integración de Fortify y Kiuwan.",
-              "Lideré la modernización del ecosistema legacy, orquestando la migración de complejas aplicaciones monolíticas hacia una arquitectura de microservicios desacoplados."
+              "Desarrollé en equipo el sistema transaccional de anulaciones de Webpay para Transbank (Java/Spring Boot), con más de 1 millón de operaciones diarias.",
+              "Reduje cerca de un 50% las vulnerabilidades críticas aplicando OWASP y PCI-DSS, con análisis de código seguro (Fortify, Kiuwan) antes de cada entrega.",
+              "Participé en la migración de monolitos a microservicios y me consolidé como referente técnico del sistema hasta el cierre del proyecto."
             ],
             stack: [
               "Java",
               "Spring Boot",
+              "Spring Batch",
+              "JPA/Hibernate",
               "JUnit",
               "Mockito",
               "Oracle DB",
@@ -816,9 +818,9 @@ const resources = {
             logo: "/exp/falabella.jpeg",
             industry: "RRHH",
             achievements: [
-              "Lideré la evolución e integración de soluciones tecnológicas corporativas críticas para unificar la operativa interna y mejorar la eficiencia a nivel de ecosistema.",
-              "Evolucioné y escalé la gestión de Recursos Humanos a nivel corporativo, impactando la operativa de más de 50.000 empleados mediante la optimización continua y el desarrollo de nuevos módulos críticos para el Sistema de Personal y Remuneraciones.",
-              "Aseguré el alineamiento entre las necesidades de negocio y la ejecución técnica, liderando la toma de requerimientos y traduciendo las demandas de stakeholders no técnicos en soluciones de software viables."
+              "Desarrollé nuevos módulos y mejoras para el Sistema de Personal y Remuneraciones corporativo, usado por más de 50.000 empleados.",
+              "Integré aplicaciones internas de RRHH con otros sistemas corporativos para unificar la operativa.",
+              "Levanté requerimientos con usuarios de negocio y los traduje en especificaciones y desarrollos."
             ],
             stack: [
               "Java",
@@ -838,9 +840,9 @@ const resources = {
             logo: "/exp/nttdata.jpeg",
             industry: "Telecom",
             achievements: [
-              "Desarrollé e integré componentes core para proyectos de telecomunicaciones de gran escala, asegurando la calidad transaccional y el rendimiento de plataformas orientadas al cliente final.",
-              "Garanticé la migración de servicios críticos en el portal masivo de Movistar Chile, manteniendo la continuidad operativa en un entorno de alta concurrencia 24/7 mediante servicios backend y frontend robustos.",
-              "Aumenté la autonomía del usuario para gestionar operaciones de autoservicio, desarrollando y desplegando funcionalidades transaccionales que redujeron la carga operativa sobre los canales tradicionales de atención."
+              "Desarrollé componentes backend para proyectos de telecomunicaciones de gran escala.",
+              "Participé en la migración de servicios del portal privado de clientes de Movistar Chile, de alto tráfico y disponible 24/7, sin cortes de servicio.",
+              "Desarrollé funcionalidades de autoservicio para que los clientes resolvieran trámites en línea, reduciendo la carga de los canales de atención."
             ],
             stack: [
               "Java",
