@@ -22,7 +22,7 @@ const resources = {
         location: "Gandía, Spain",
         sticker: "{{years}} years of experience",
         download_cv: "Download CV",
-        cv_href: "/cv/Alvaro-Maldonado-CV-EN.pdf",
+        cv_href: "/cv/CV_Alvaro_Maldonado_EN.pdf",
         contact_button: "Let's talk",
       },
       about: {
@@ -603,7 +603,7 @@ const resources = {
         location: "Gandía, España",
         sticker: "{{years}} años de experiencia",
         download_cv: "Descargar CV",
-        cv_href: "/cv/Alvaro-Maldonado-CV-ES.pdf",
+        cv_href: "/cv/CV_Alvaro_Maldonado_ES.pdf",
         contact_button: "Hablemos",
       },
       about: {
