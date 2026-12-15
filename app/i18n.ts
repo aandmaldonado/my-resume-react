@@ -15,7 +15,7 @@ const resources = {
         contact: "Contact",
       },
       hero: {
-        status: "Open to opportunities · Remote in Spain",
+        status: "Available · Remote or relocation",
         headline: "Senior Backend Engineer & Tech Lead",
         chips: ["Java", "Spring Boot", "Hexagonal Architecture", "Domain-Driven Design", "Spec-Driven Development"],
         lead: "I modernize critical financial systems, from legacy to scalable platforms. I bridge business and technology, and apply AI where it adds real value, helping teams ship faster and better.",
@@ -597,7 +597,7 @@ const resources = {
         contact: "Contacto",
       },
       hero: {
-        status: "Abierto a oportunidades · Remoto en España",
+        status: "Disponible · Remoto o relocation",
         headline: "Senior Backend Engineer & Tech Lead",
         chips: ["Java", "Spring Boot", "Arquitectura Hexagonal", "Domain-Driven Design", "Spec-Driven Development"],
         lead: "Llevo sistemas financieros del legacy a plataformas modernas y escalables. Alineo negocio y tecnología, y aplico IA donde aporta valor real para que el equipo entregue más y mejor.",
