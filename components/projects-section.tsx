@@ -1,12 +1,10 @@
 "use client"
 
 import { useTranslation } from "react-i18next"
-import { trackProjectClick, trackProjectFilter } from "@/lib/analytics"
+import { trackProjectClick } from "@/lib/analytics"
 import {
   BrainCircuit,
   Bot,
-  Users,
-  Rocket,
   LucideIcon,
   Link,
   Github,
@@ -15,72 +13,54 @@ import {
   Scale,
   Banknote,
   Info,
-  ArrowLeft,
-  Filter,
-  Landmark
+  ArrowLeft
 } from "lucide-react"
 import React, { useState } from "react"
-import { Button } from "./ui/button"
 import { motion } from "framer-motion"
 import { cn } from "@/lib/utils"
 
-// Asignación de iconos, colores y categorías por índice
-const iconMap: { icon: LucideIcon; color: string; bgColor: string; borderColor: string; category: string }[] = [
+const iconMap: { icon: LucideIcon; color: string; bgColor: string; borderColor: string }[] = [
   {
     icon: Bot,
     color: "text-green-400",
     bgColor: "bg-green-900/20",
-    borderColor: "border-green-500/20",
-    category: "ai"
+    borderColor: "border-green-500/20"
   },
   {
     icon: BrainCircuit,
     color: "text-purple-400",
     bgColor: "bg-purple-900/20",
-    borderColor: "border-purple-500/20",
-    category: "ai"
+    borderColor: "border-purple-500/20"
   },
   {
     icon: Scale,
     color: "text-lime-400",
     bgColor: "bg-lime-900/20",
-    borderColor: "border-lime-500/20",
-    category: "bank"
+    borderColor: "border-lime-500/20"
   },
   {
     icon: Clock,
     color: "text-cyan-400",
     bgColor: "bg-cyan-900/20",
-    borderColor: "border-cyan-500/20",
-    category: "hr"
+    borderColor: "border-cyan-500/20"
   },
   {
     icon: Banknote,
     color: "text-teal-400",
     bgColor: "bg-teal-900/20",
-    borderColor: "border-teal-500/20",
-    category: "bank"
+    borderColor: "border-teal-500/20"
   },
   {
     icon: CreditCard,
     color: "text-blue-400",
     bgColor: "bg-blue-900/20",
-    borderColor: "border-blue-500/20",
-    category: "bank"
+    borderColor: "border-blue-500/20"
   }
 ]
-
-const filters = [
-  { id: "all", icon: Filter },
-  { id: "bank", icon: Landmark },
-  { id: "hr", icon: Users },
-  { id: "ai", icon: BrainCircuit }
-];
 
 export default function ProjectsSection() {
   const { t } = useTranslation()
   const [flipped, setFlipped] = useState<{ [key: number]: boolean }>({})
-  const [activeFilter, setActiveFilter] = useState<string>("all")
   const projects = t("projects.projects", { returnObjects: true }) as any[]
 
   // Renderiza el contenido extendido del modal
@@ -90,11 +70,6 @@ export default function ProjectsSection() {
     }
     return project.description ? [project.description] : []
   }
-
-  // Filtrado por categoría usando iconMap[idx].category
-  const filteredProjects = projects.filter((_, idx) =>
-    activeFilter === "all" ? true : iconMap[idx].category === activeFilter
-  )
 
   return (
     <section id="projects" className="py-12 sm:py-16 bg-dark-bg">
@@ -125,37 +100,9 @@ export default function ProjectsSection() {
               </>
             )}
           </h2>
-          {/* Filtros */}
-          <div className="flex flex-wrap justify-center gap-3 mb-12">
-            {filters.map((filter) => {
-              const IconComponent = filter.icon;
-              const isActive = activeFilter === filter.id;
-              return (
-                <Button
-                  key={filter.id}
-                  variant="ghost"
-                  size="sm"
-                  onClick={() => {
-                    setActiveFilter(filter.id);
-                    trackProjectFilter(filter.id);
-                  }}
-                  className={cn(
-                    "flex items-center gap-2 transition-all rounded-lg h-9 px-4",
-                    isActive
-                      ? "bg-blue-950/40 text-blue-400 border border-blue-500/50 backdrop-blur-sm shadow-glow-blue hover:bg-blue-900/60 hover:text-blue-300"
-                      : "bg-dark-card/40 border border-white/5 text-gray-400 hover:text-white hover:border-white/20 hover:bg-white/5"
-                  )}
-                >
-                  <IconComponent className="w-4 h-4" />
-                  {t(`projects.filters.${filter.id}`)}
-                </Button>
-              );
-            })}
-          </div>
-          {/* Grilla de proyectos filtrados */}
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
-            {filteredProjects.map((project, idx) => {
-              const globalIdx = projects.findIndex(p => p.title === project.title)
+            {projects.map((project, idx) => {
+              const globalIdx = idx
               const { icon: Icon, color, bgColor, borderColor } = iconMap[globalIdx % iconMap.length]
               const isFlipped = flipped[globalIdx]
               return (
@@ -291,15 +238,7 @@ export default function ProjectsSection() {
               )
             })}
           </div>
-          {/* Mensaje si no hay proyectos */}
-          {filteredProjects.length === 0 && (
-            <div className="text-center py-12">
-              <p className="text-gray-500">
-                No hay proyectos para la categoría seleccionada.
-              </p>
-            </div>
-          )}
-        </motion.div>
+          </motion.div>
       </div>
     </section>
   )

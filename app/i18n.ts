@@ -9,7 +9,7 @@ const resources = {
         about: "About",
         experience: "Experience",
         education: "Education",
-        projects: "Solutions",
+        projects: "Projects",
         skills: "Stack",
         recommendations: "Testimonials",
         contact: "Contact",
@@ -27,31 +27,28 @@ const resources = {
       },
       about: {
         title: "About",
-        intro: "I started as a software engineer in Chile, and over {{years}} years I have worked across retail, HR, legal, AI and robotics and, above all, banking and payments. That mix taught me to understand the business before touching the code. I now live in Gandía and modernize critical financial systems, leading teams and using AI where it really adds up.",
+        intro: "I started as a software engineer in Chile, and over {{years}} years I have worked across HR, legal, AI & Robotics and, above all, banking and payments. That mix taught me to understand the business before touching the code. I now live in Gandía and modernize critical financial systems, leading teams and using AI where it really adds up.",
         languages: ["Spanish · native", "English · B2"],
         cards: [
           {
             icon: "layers",
             title: "Modernization with judgment",
-            description: "I take systems from legacy to clean architectures (DDD, hexagonal, microservices) with quality built in: Clean Code, shift-left testing, and CI/CD.",
-            proof: "Payment core of 500,000 tx/day, −45% critical incidents."
+            description: "I take systems from legacy to clean architectures (DDD, hexagonal architecture, microservices) with quality built in: Clean Code, shift-left testing, and CI/CD."
           },
           {
             icon: "handshake",
             title: "Bridge between business and technology",
-            description: "I translate business goals into technical decisions and coordinate areas, vendors, and teams so the change reaches production.",
-            proof: "Legal engine of 10,000 documents/month: from 48 h to 3 s."
+            description: "I translate business goals into technical decisions and coordinate areas, vendors, and teams so the change reaches production."
           },
           {
             icon: "brain",
             title: "AI where it adds value",
-            description: "I don't apply it to everything. I bring it into the stages of the development cycle where it speeds the team up, always with human oversight and measurable impact.",
-            proof: "−30% cycle time with Spec-Driven Development."
+            description: "I don't apply it to everything. I bring it into the stages of the development cycle where it speeds the team up, always with human oversight and measurable impact."
           }
         ],
       },
       experience: {
-        title: "Professional Impact & Track Record",
+        title: "Experience",
         counter: "experiences",
         description: "Description",
         achievements: "Key Achievements",
@@ -60,10 +57,11 @@ const resources = {
         experiences: [
           {
             company: "InAdvance Consulting Group",
-            position: "Senior Backend Engineer & Integration Lead",
+            position: "Integration Lead",
             period: "2024 - Present",
-            location: "Chile",
+            location: "Remote in Spain",
             logo: "/exp/inadvance.jpeg",
+            industry: "Banking",
             achievements: [
               "Led the modernization of the payment core, managing distributed microservices architectures with Java and Spring Boot to support 500,000 daily transactions with zero downtime.",
               "Reduced critical incidents by 45% by defining and enforcing quality standards, CI/CD pipelines, and Shift-Left testing, bolstering software reliability and security.",
@@ -71,26 +69,39 @@ const resources = {
               "Decreased cycle time by 30% and guaranteed cloud service interoperability by adopting Spec-Driven Development (SDD) alongside AI-assisted backend engineering practices."
             ],
             stack: [
-              "Java 17/21",
+              "Java",
               "Spring Boot",
-              "PostgreSQL/MongoDB",
-              "AI-Assisted Dev (GitHub Copilot, Cursor, Gemini, Antigravity)",
-              "Shift-Left Testing & Security (SonarQube, Veracode, Spock, Karate Framework, ArchUnit)",
-              "CI/CD (GitHub Actions, Jenkins, Azure DevOps)",
+              "PostgreSQL",
+              "MongoDB",
+              "GitHub Copilot",
+              "Gemini",
+              "Antigravity",
+              "SonarQube",
+              "Veracode",
+              "Spock",
+              "Karate",
+              "ArchUnit",
+              "GitHub Actions",
+              "Jenkins",
+              "Azure DevOps",
               "Docker",
               "Kubernetes",
               "Splunk",
               "Dynatrace",
               "Swagger/OpenAPI",
-              "API Security (OAuth2, JWT)"
+              "OAuth2",
+              "JWT",
+              "Gradle",
+              "Mockito"
             ]
           },
           {
             company: "Imagemaker",
-            position: "Senior Backend Engineer & Tech Consultant",
+            position: "Senior Backend Engineer",
             period: "2023 - 2024",
             location: "Chile",
             logo: "/exp/imagemaker.jpeg",
+            industry: "Banking",
             achievements: [
               "Architected an AI-driven Legal Engine processing 10,000 monthly documents, slashing operational response times from 48 hours to 3 seconds through a cloud-native architecture.",
               "Accelerated product delivery and reduced technical debt by 30% by orchestrating the transition to scalable microservices with fully automated CI/CD pipelines.",
@@ -98,29 +109,37 @@ const resources = {
               "Led the strategic alignment between engineering and business stakeholders, translating complex requirements into technical roadmaps that ensured the successful adoption of the new cloud architecture."
             ],
             stack: [
-              "Java 11/17/21",
+              "Java",
               "Spring Boot",
               "Oracle DB",
               "Python",
               "FastAPI",
-              "GenAI (LLMs/RAG, OpenAI API)",
-              "AI-Assisted Dev (GitHub Copilot)",
-              "Shift-Left Testing & Security (SonarQube, Veracode, JUnit, Mockito)",
-              "CI/CD (Bamboo)",
-              "Amazon Web Services (AWS)",
+              "GitHub Copilot",
+              "SonarQube",
+              "Veracode",
+              "JUnit",
+              "Mockito",
+              "Bamboo",
+              "Bitbucket",
+              "AWS",
               "Docker",
               "Kubernetes",
-              "Observabilidad (Splunk, Dynatrace, Elasticsearch)",
+              "Splunk",
+              "Dynatrace",
+              "Elasticsearch",
               "Swagger/OpenAPI",
-              "API Security (OAuth2, JWT)"
+              "OAuth2",
+              "JWT",
+              "Maven"
             ]
           },
           {
             company: "Falabella",
-            position: "Technical Lead",
+            position: "Tech Lead",
             period: "2022 - 2023",
             location: "Chile",
             logo: "/exp/falabella.jpeg",
+            industry: "HR",
             achievements: [
               "Led the technical modernization of the corporate attendance system for 50,000+ employees across LATAM, cutting technical debt by 35% with Java, Spring Boot, and microservices.",
               "Delivered high availability with zero operational outages for 50,000+ active users through a decoupled transactional core built on Domain-Driven Design (DDD).",
@@ -128,26 +147,30 @@ const resources = {
               "Standardized corporate SaaS integrations, accelerating time-to-market by 30% while strengthening interoperability and integration security."
             ],
             stack: [
-              "Java 17/21",
+              "Java",
               "Spring Boot",
               "PL/SQL",
               "Oracle DB",
-              "Event-Driven Architecture (Apache Kafka, GCP Pub/Sub)",
+              "Apache Kafka",
               "GCP",
+              "Pub/Sub",
               "Swagger/OpenAPI",
-              "AI-Assisted Dev (GitHub Copilot)",
-              "CI/CD (Gitlab)",
+              "GitHub Copilot",
+              "SonarQube",
+              "GitLab",
               "Docker",
               "Kubernetes",
-              "API Security (OAuth2, JWT)"
+              "OAuth2",
+              "JWT"
             ]
           },
           {
             company: "Neurogenesis IA Technologies",
-            position: "CTO & Co-Founder | AI Engineer",
+            position: "CTO & Co-Founder",
             period: "2021 - 2022",
             location: "Spain",
             logo: "/exp/neurogenesis.jpeg",
+            industry: "AI",
             achievements: [
               "Orchestrated the foundational technical strategy, transforming academic research into a scalable commercial product that successfully validated the business model.",
               "Built a strategic Data Moat by engineering an automated pipeline to curate raw images and videos, structuring a proprietary dataset of 10,000+ records for the computer vision system.",
@@ -160,24 +183,29 @@ const resources = {
               "PyTorch",
               "TensorFlow",
               "Keras",
-              "Computer Vision (CNNs, OpenCV, Segmentation)",
-              "Transformers (Hugging Face, GPT-3 / OpenAI API)",
-              "ML Clásico (Scikit-Learn)",
+              "OpenCV",
+              "Hugging Face",
+              "Scikit-Learn",
               "NumPy",
               "Pandas",
               "Matplotlib",
               "Seaborn",
               "SciPy",
-              "AWS (SageMaker, Rekognition, EC2, S3, IAM)",
-              "Jupyter Notebook"
+              "AWS",
+              "SageMaker",
+              "Rekognition",
+              "Jupyter Notebook",
+              "Raspberry Pi Pico",
+              "MicroPython"
             ]
           },
           {
             company: "NTT DATA",
-            position: "Senior Backend Engineer & Tech Consultant",
+            position: "Senior Backend Engineer",
             period: "2019 - 2021",
             location: "Chile",
             logo: "/exp/nttdata.jpeg",
+            industry: "Banking",
             achievements: [
               "Architected a high-availability transactional core, successfully processing 1M+ daily operations in Java and Spring Boot environments to support business scale.",
               "Safeguarded the technical delivery lifecycle, slashing critical vulnerabilities by 50% through the enforcement of strict compliance standards including OWASP and PCI.",
@@ -185,15 +213,61 @@ const resources = {
               "Led the modernization of the legacy ecosystem, orchestrating the strategic migration from monolithic applications to decoupled microservices architectures."
             ],
             stack: [
-              "Java 8/11",
+              "Java",
               "Spring Boot",
+              "JUnit",
+              "Mockito",
               "Oracle DB",
-              "Ciberseguridad & Cumplimiento (PCI-DSS, OWASP Top 10)",
               "Swagger/OpenAPI",
-              "API Security (OAuth2, JWT)",
+              "JWT",
+              "SonarQube",
               "Fortify",
               "Kiuwan",
-              "GitLab"
+              "GitLab",
+              "Maven"
+            ]
+          },
+          {
+            company: "Falabella",
+            position: "Backend Engineer",
+            period: "2015 - 2019",
+            location: "Chile",
+            logo: "/exp/falabella.jpeg",
+            industry: "HR",
+            achievements: [
+              "Led the evolution and integration of critical corporate technology solutions to unify internal operations and improve efficiency across the ecosystem.",
+              "Evolved and scaled corporate Human Resources management, directly impacting operations for more than 50,000 employees through continuous optimization and new critical modules for the Personnel and Compensation System.",
+              "Aligned business needs with technical execution, leading requirements gathering and translating non-technical stakeholder demands into viable software solutions."
+            ],
+            stack: [
+              "Java",
+              "Oracle DB",
+              "PL/SQL",
+              "SVN",
+              "Shell Script",
+              "Control-M",
+              "Apache Tomcat"
+            ]
+          },
+          {
+            company: "NTT DATA",
+            position: "Backend Engineer",
+            period: "2010 - 2014",
+            location: "Chile",
+            logo: "/exp/nttdata.jpeg",
+            industry: "Telecom",
+            achievements: [
+              "Developed and integrated core components for large-scale telecommunications projects, ensuring transactional quality and performance of customer-facing platforms.",
+              "Guaranteed the migration of critical services on Movistar Chile's high-traffic portal, keeping operations continuous in a 24/7 high-concurrency environment through robust backend and frontend services.",
+              "Increased user autonomy for self-service operations by building and deploying transactional features that reduced the load on traditional service channels."
+            ],
+            stack: [
+              "Java",
+              "Oracle DB",
+              "IBM WebSphere",
+              "Oracle WebLogic",
+              "SVN",
+              "SonarQube"
             ]
           }
         ]
@@ -295,18 +369,12 @@ const resources = {
         ]
       },
       projects: {
-        title: "Featured Enterprise Solutions",
+        title: "Featured Projects",
         counter: "projects",
         more_info: "More Info",
         external_link: "External Link",
         github_repo: "GitHub",
         close: "Back",
-        filters: {
-          all: "All",
-          bank: "Bank",
-          hr: "HR",
-          ai: "AI"
-        },
         projects: [
           {
             title: "AcuaMattic",
@@ -520,9 +588,9 @@ const resources = {
     translation: {
       nav: {
         about: "Sobre mí",
-        experience: "Trayectoria",
+        experience: "Experiencia",
         education: "Formación",
-        projects: "Soluciones",
+        projects: "Proyectos",
         skills: "Stack",
         recommendations: "Testimonios",
         contact: "Contacto",
@@ -540,31 +608,28 @@ const resources = {
       },
       about: {
         title: "Sobre mí",
-        intro: "Empecé como ingeniero de software en Chile y en {{years}} años he pasado por retail, RR. HH., legal, IA y robótica y, sobre todo, banca y pagos. Esa mezcla me enseñó a entender el negocio antes de tocar el código. Hoy vivo en Gandía y me dedico a modernizar sistemas financieros críticos, liderando equipos y usando la IA donde de verdad suma.",
+        intro: "Empecé como ingeniero de software en Chile y en {{years}} años he pasado por RRHH, legal, IA & Robótica y, sobre todo, banca y pagos. Esa mezcla me enseñó a entender el negocio antes de tocar el código. Hoy vivo en Gandía y me dedico a modernizar sistemas financieros críticos, liderando equipos y usando la IA donde de verdad suma.",
         languages: ["Español · nativo", "Inglés · B2"],
         cards: [
           {
             icon: "layers",
             title: "Modernización con criterio",
-            description: "Saco sistemas del legacy a arquitecturas limpias (DDD, hexagonal, microservicios) con calidad de serie: Clean Code, shift-left testing y CI/CD.",
-            proof: "Core de pagos de 500.000 tx/día, −45 % de incidentes críticos."
+            description: "Saco sistemas del legacy a arquitecturas limpias (DDD, arquitectura hexagonal, microservicios) con calidad de serie: Clean Code, shift-left testing y CI/CD."
           },
           {
             icon: "handshake",
             title: "Puente entre negocio y tecnología",
-            description: "Traduzco objetivos de negocio en decisiones técnicas y coordino áreas, proveedores y equipos para que el cambio llegue a producción.",
-            proof: "Motor legal de 10.000 documentos/mes: de 48 h a 3 s."
+            description: "Traduzco objetivos de negocio en decisiones técnicas y coordino áreas, proveedores y equipos para que el cambio llegue a producción."
           },
           {
             icon: "brain",
             title: "IA donde aporta valor",
-            description: "No la aplico a todo. La integro en las fases del ciclo de desarrollo donde acelera al equipo, siempre con supervisión humana y con impacto medible.",
-            proof: "−30 % de cycle time con Spec-Driven Development."
+            description: "No la aplico a todo. La integro en las fases del ciclo de desarrollo donde acelera al equipo, siempre con supervisión humana y con impacto medible."
           }
         ],
       },
       experience: {
-        title: "Historial de Impacto Profesional",
+        title: "Experiencia",
         counter: "experiencias",
         description: "Descripción",
         achievements: "Logros Clave",
@@ -573,10 +638,11 @@ const resources = {
         experiences: [
           {
             company: "InAdvance Consulting Group",
-            position: "Senior Backend Engineer & Integration Lead",
+            position: "Integration Lead",
             period: "2024 - Presente",
-            location: "Chile",
+            location: "Remoto en España",
             logo: "/exp/inadvance.jpeg",
+            industry: "Banca",
             achievements: [
               "Lidero la modernización del núcleo de pagos, gestionando arquitecturas distribuidas basadas en microservicios con Java y Spring Boot que soportan 500.000 transacciones diarias sin interrupciones.",
               "Reduje un 45% los incidentes críticos al definir y aplicar estándares de calidad, pipelines de CI/CD y pruebas Shift-Left, reforzando la fiabilidad y la seguridad del software.",
@@ -584,26 +650,39 @@ const resources = {
               "Reduje un 30% el cycle time y garanticé la interoperabilidad de servicios en la nube mediante Spec-Driven Development (SDD) y buenas prácticas de ingeniería backend asistida por IA."
             ],
             stack: [
-              "Java 17/21",
+              "Java",
               "Spring Boot",
-              "PostgreSQL/MongoDB",
-              "AI-Assisted Dev (GitHub Copilot, Cursor, Gemini, Antigravity)",
-              "Shift-Left Testing & Security (SonarQube, Veracode, Spock, Karate Framework, ArchUnit)",
-              "CI/CD (GitHub Actions, Jenkins, Azure DevOps)",
+              "PostgreSQL",
+              "MongoDB",
+              "GitHub Copilot",
+              "Gemini",
+              "Antigravity",
+              "SonarQube",
+              "Veracode",
+              "Spock",
+              "Karate",
+              "ArchUnit",
+              "GitHub Actions",
+              "Jenkins",
+              "Azure DevOps",
               "Docker",
               "Kubernetes",
               "Splunk",
               "Dynatrace",
               "Swagger/OpenAPI",
-              "API Security (OAuth2, JWT)"
+              "OAuth2",
+              "JWT",
+              "Gradle",
+              "Mockito"
             ]
           },
           {
             company: "Imagemaker",
-            position: "Senior Backend Engineer & Tech Consultant",
+            position: "Senior Backend Engineer",
             period: "2023 - 2024",
             location: "Chile",
             logo: "/exp/imagemaker.jpeg",
+            industry: "Banca",
             achievements: [
               "Diseñé un Motor de IA para análisis legal que procesa 10.000 documentos mensuales, reduciendo los tiempos de respuesta operativos de 48 horas a 3 segundos bajo una arquitectura cloud-native.",
               "Aceleré el despliegue de producto y reduje la deuda técnica en un 30% al orquestar la transición hacia microservicios escalables con pipelines de CI/CD totalmente automatizados.",
@@ -611,29 +690,37 @@ const resources = {
               "Lideré la alineación estratégica entre el equipo de ingeniería y los stakeholders de negocio, traduciendo requerimientos complejos en roadmaps técnicos que aseguraron la adopción exitosa de la nueva arquitectura cloud."
             ],
             stack: [
-              "Java 11/17/21",
+              "Java",
               "Spring Boot",
               "Oracle DB",
               "Python",
               "FastAPI",
-              "GenAI (LLMs/RAG, OpenAI API)",
-              "AI-Assisted Dev (GitHub Copilot)",
-              "Shift-Left Testing & Security (SonarQube, Veracode, JUnit, Mockito)",
-              "CI/CD (Bamboo)",
-              "Amazon Web Services (AWS)",
+              "GitHub Copilot",
+              "SonarQube",
+              "Veracode",
+              "JUnit",
+              "Mockito",
+              "Bamboo",
+              "Bitbucket",
+              "AWS",
               "Docker",
               "Kubernetes",
-              "Observabilidad (Splunk, Dynatrace, Elasticsearch)",
+              "Splunk",
+              "Dynatrace",
+              "Elasticsearch",
               "Swagger/OpenAPI",
-              "API Security (OAuth2, JWT)"
+              "OAuth2",
+              "JWT",
+              "Maven"
             ]
           },
           {
             company: "Falabella",
-            position: "Technical Lead",
+            position: "Tech Lead",
             period: "2022 - 2023",
             location: "Chile",
             logo: "/exp/falabella.jpeg",
+            industry: "RRHH",
             achievements: [
               "Dirigí la modernización tecnológica del sistema de asistencia corporativo para +50.000 empleados en LATAM, logrando una reducción del 35% en la deuda técnica con Java, Spring Boot y microservicios.",
               "Garanticé alta disponibilidad sin caídas operativas para +50.000 usuarios activos mediante un núcleo transaccional desacoplado basado en Domain-Driven Design (DDD).",
@@ -641,26 +728,30 @@ const resources = {
               "Estandaricé la integración de ecosistemas SaaS a nivel corporativo, acelerando el time-to-market un 30% y reforzando la interoperabilidad y la seguridad en las integraciones."
             ],
             stack: [
-              "Java 17/21",
+              "Java",
               "Spring Boot",
               "PL/SQL",
               "Oracle DB",
-              "Event-Driven Architecture (Apache Kafka, GCP Pub/Sub)",
+              "Apache Kafka",
               "GCP",
+              "Pub/Sub",
               "Swagger/OpenAPI",
-              "AI-Assisted Dev (GitHub Copilot)",
-              "CI/CD (Gitlab)",
+              "GitHub Copilot",
+              "SonarQube",
+              "GitLab",
               "Docker",
               "Kubernetes",
-              "API Security (OAuth2, JWT)"
+              "OAuth2",
+              "JWT"
             ]
           },
           {
             company: "Neurogenesis IA Technologies",
-            position: "CTO & Co-Fundador | AI Engineer",
+            position: "CTO & Co-Founder",
             period: "2021 - 2022",
             location: "España",
             logo: "/exp/neurogenesis.jpeg",
+            industry: "IA",
             achievements: [
               "Orquesté la estrategia tecnológica fundacional, transformando investigación académica en un producto comercial escalable que validó el modelo de negocio de la compañía.",
               "Construí una ventaja competitiva (Data Moat) mediante el diseño de un pipeline automatizado para curar imágenes y videos crudos, estructurando un dataset propietario de +10.000 registros para el sistema de visión artificial.",
@@ -673,24 +764,29 @@ const resources = {
               "PyTorch",
               "TensorFlow",
               "Keras",
-              "Computer Vision (CNNs, OpenCV, Segmentation)",
-              "Transformers (Hugging Face, GPT-3 / OpenAI API)",
-              "ML Clásico (Scikit-Learn)",
+              "OpenCV",
+              "Hugging Face",
+              "Scikit-Learn",
               "NumPy",
               "Pandas",
               "Matplotlib",
               "Seaborn",
               "SciPy",
-              "AWS (SageMaker, Rekognition, EC2, S3, IAM)",
-              "Jupyter Notebook"
+              "AWS",
+              "SageMaker",
+              "Rekognition",
+              "Jupyter Notebook",
+              "Raspberry Pi Pico",
+              "MicroPython"
             ]
           },
           {
             company: "NTT DATA",
-            position: "Senior Backend Engineer & Tech Consultant",
+            position: "Senior Backend Engineer",
             period: "2019 - 2021",
             location: "Chile",
             logo: "/exp/nttdata.jpeg",
+            industry: "Banca",
             achievements: [
               "Arquitecté un núcleo transaccional de alta disponibilidad, soportando con éxito el procesamiento de +1 millón de operaciones diarias en entornos Java y Spring Boot para escalar el negocio.",
               "Blindé la seguridad del delivery técnico, reduciendo las vulnerabilidades críticas en un 50% al auditar e implementar estrictos estándares normativos como OWASP y PCI.",
@@ -698,15 +794,61 @@ const resources = {
               "Lideré la modernización del ecosistema legacy, orquestando la migración de complejas aplicaciones monolíticas hacia una arquitectura de microservicios desacoplados."
             ],
             stack: [
-              "Java 8/11",
+              "Java",
               "Spring Boot",
+              "JUnit",
+              "Mockito",
               "Oracle DB",
-              "Ciberseguridad & Cumplimiento (PCI-DSS, OWASP Top 10)",
               "Swagger/OpenAPI",
-              "API Security (OAuth2, JWT)",
+              "JWT",
+              "SonarQube",
               "Fortify",
               "Kiuwan",
-              "GitLab"
+              "GitLab",
+              "Maven"
+            ]
+          },
+          {
+            company: "Falabella",
+            position: "Backend Engineer",
+            period: "2015 - 2019",
+            location: "Chile",
+            logo: "/exp/falabella.jpeg",
+            industry: "RRHH",
+            achievements: [
+              "Lideré la evolución e integración de soluciones tecnológicas corporativas críticas para unificar la operativa interna y mejorar la eficiencia a nivel de ecosistema.",
+              "Evolucioné y escalé la gestión de Recursos Humanos a nivel corporativo, impactando la operativa de más de 50.000 empleados mediante la optimización continua y el desarrollo de nuevos módulos críticos para el Sistema de Personal y Remuneraciones.",
+              "Aseguré el alineamiento entre las necesidades de negocio y la ejecución técnica, liderando la toma de requerimientos y traduciendo las demandas de stakeholders no técnicos en soluciones de software viables."
+            ],
+            stack: [
+              "Java",
+              "Oracle DB",
+              "PL/SQL",
+              "SVN",
+              "Shell Script",
+              "Control-M",
+              "Apache Tomcat"
+            ]
+          },
+          {
+            company: "NTT DATA",
+            position: "Backend Engineer",
+            period: "2010 - 2014",
+            location: "Chile",
+            logo: "/exp/nttdata.jpeg",
+            industry: "Telecom",
+            achievements: [
+              "Desarrollé e integré componentes core para proyectos de telecomunicaciones de gran escala, asegurando la calidad transaccional y el rendimiento de plataformas orientadas al cliente final.",
+              "Garanticé la migración de servicios críticos en el portal masivo de Movistar Chile, manteniendo la continuidad operativa en un entorno de alta concurrencia 24/7 mediante servicios backend y frontend robustos.",
+              "Aumenté la autonomía del usuario para gestionar operaciones de autoservicio, desarrollando y desplegando funcionalidades transaccionales que redujeron la carga operativa sobre los canales tradicionales de atención."
+            ],
+            stack: [
+              "Java",
+              "Oracle DB",
+              "IBM WebSphere",
+              "Oracle WebLogic",
+              "SVN",
+              "SonarQube"
             ]
           }
         ]
@@ -808,18 +950,12 @@ const resources = {
         ]
       },
       projects: {
-        title: "Casos de Éxito (Enterprise)",
+        title: "Proyectos destacados",
         counter: "proyectos",
         more_info: "Más Info",
         external_link: "Link Externo",
         github_repo: "GitHub",
         close: "Volver",
-        filters: {
-          all: "Todos",
-          bank: "Banca",
-          hr: "RRHH",
-          ai: "IA"
-        },
         projects: [
           {
             title: "AcuaMattic",

@@ -17,7 +17,6 @@ type AboutCard = {
   icon: string
   title: string
   description: string
-  proof: string
 }
 
 export default function AboutSection() {
@@ -80,9 +79,6 @@ export default function AboutSection() {
                   <Icon className="h-8 w-8 text-cyan-400" aria-hidden="true" />
                   <h3 className="mb-2 mt-4 text-left text-xl font-bold text-white">{card.title}</h3>
                   <p className="text-left text-sm leading-relaxed text-gray-300">{card.description}</p>
-                  <p className="mt-4 border-t border-cyan-400/20 pt-3 text-left text-sm font-medium text-cyan-200">
-                    {card.proof}
-                  </p>
                 </GlassCard>
               )
             })}

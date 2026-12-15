@@ -2,11 +2,21 @@
 
 import { useEffect, useRef, useState, type KeyboardEvent } from "react"
 import { useTranslation } from "react-i18next"
-import { Calendar, MapPin } from "lucide-react"
 import { motion } from "framer-motion"
 import Image from "next/image"
+import { BrainCircuit, Landmark, RadioTower, Users, type LucideIcon } from "lucide-react"
 import { extractStackIcons, type StackIcon } from "@/lib/stack-icons"
 import { cn } from "@/lib/utils"
+
+const industryIcons: Record<string, LucideIcon> = {
+  Banking: Landmark,
+  Banca: Landmark,
+  HR: Users,
+  RRHH: Users,
+  AI: BrainCircuit,
+  IA: BrainCircuit,
+  Telecom: RadioTower,
+}
 
 type Experience = {
   company: string
@@ -14,6 +24,7 @@ type Experience = {
   period: string
   location: string
   logo: string
+  industry: string
   achievements?: string[]
   stack?: string[]
 }
@@ -56,6 +67,7 @@ export default function ExperienceSection() {
 
   const activeIndex = Math.min(selected, Math.max(experiences.length - 1, 0))
   const active = experiences[activeIndex]
+  const IndustryIcon = active ? industryIcons[active.industry] : undefined
 
   useEffect(() => {
     const media = window.matchMedia("(min-width: 1024px)")
@@ -223,14 +235,14 @@ export default function ExperienceSection() {
                           @ {active.company}
                         </span>
                       </h3>
-                      <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-gray-400">
-                        <span className="inline-flex items-center gap-2">
-                          <Calendar className="h-4 w-4 text-blue-400" />
-                          {active.period}
-                        </span>
-                        <span className="inline-flex items-center gap-2">
-                          <MapPin className="h-4 w-4 text-cyan-400" />
-                          {active.location}
+                      <div className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-2 text-sm text-gray-400">
+                        <span>{active.period}</span>
+                        <span aria-hidden="true">·</span>
+                        <span>{active.location}</span>
+                        <span aria-hidden="true">·</span>
+                        <span className="inline-flex items-center gap-1.5 rounded-full border border-cyan-400/40 bg-cyan-400/10 px-2.5 py-0.5 text-xs font-medium text-cyan-200">
+                          {IndustryIcon && <IndustryIcon className="h-3.5 w-3.5" aria-hidden="true" />}
+                          {active.industry}
                         </span>
                       </div>
                     </div>
