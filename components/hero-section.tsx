@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button"
 import { trackCTAClick, trackSocialClick } from "@/lib/analytics"
 
 const SOCIALS = [
-  { name: "linkedin", label: "LinkedIn", href: "https://www.linkedin.com/in/alvaro-maldonado-pinto-ai/", icon: Linkedin },
+  { name: "linkedin", label: "LinkedIn", href: "https://www.linkedin.com/in/alvaromaldonadopinto/", icon: Linkedin },
   { name: "email", label: "Email", href: "mailto:readme.md@almapi.dev", icon: Mail },
   { name: "github", label: "GitHub", href: "https://github.com/aandmaldonado", icon: Github },
 ] as const

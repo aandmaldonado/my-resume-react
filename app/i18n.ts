@@ -559,20 +559,22 @@ const resources = {
         ]
       },
       footer: {
-        slogan: "Find a way or make one!",
+        slogan: "Senior Backend Engineer & Tech Lead",
         made_with: "Designed & Built by almap[i]",
         copyright: "© {year}. ALL RIGHTS RESERVED."
       },
       contact: {
-        title: "Start a Conversation",
+        title: "Contact",
         subtitle: "Are you interested in working together or have a proposal? Contact me!",
         slogan: "Turning business vision into scalable products",
         flipHint: "Tap the card to flip it",
+        copy: "Copy email",
+        copied: "Copied",
         back: {
           email: "readme.md@almapi.dev",
-          linkedin: "@alvaro-maldonado-pinto-ai",
+          linkedin: "@alvaromaldonadopinto",
           github: "@aandmaldonado",
-          city: "Spain"
+          city: "Gandía, Spain"
         }
       },
       chatbot: chatbotTranslations.en
@@ -1134,20 +1136,22 @@ const resources = {
         ]
       },
       footer: {
-        slogan: "Find a way or make one!",
+        slogan: "Senior Backend Engineer & Tech Lead",
         made_with: "Diseñado y construido por almap[i]",
         copyright: "© {year}. TODOS LOS DERECHOS RESERVADOS."
       },
       contact: {
-        title: "Iniciemos una Conversación",
+        title: "Contacto",
         subtitle: "¿Te interesa trabajar juntos o tienes una propuesta? ¡Contáctame!",
         slogan: "Transformo visión de negocio en productos escalables",
         flipHint: "Toca la tarjeta para voltearla",
+        copy: "Copiar email",
+        copied: "Copiado",
         back: {
           email: "readme.md@almapi.dev",
-          linkedin: "@alvaro-maldonado-pinto-ai",
+          linkedin: "@alvaromaldonadopinto",
           github: "@aandmaldonado",
-          city: "España"
+          city: "Gandía, España"
         }
       },
       chatbot: chatbotTranslations.es

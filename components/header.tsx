@@ -3,7 +3,6 @@
 import { useState, useEffect } from "react"
 import { useTranslation } from "react-i18next"
 import { Menu, X } from "lucide-react"
-import Image from "next/image"
 import { trackNavClick, trackLanguageSwitch } from "@/lib/analytics"
 import type { SiteSection } from "@/lib/analytics"
 
@@ -88,18 +87,11 @@ export default function Header() {
           className="flex items-center gap-2 sm:gap-3 mr-4 sm:mr-8 shrink-0 group transition-all duration-300 border-none bg-transparent p-0 cursor-pointer"
           aria-label="Ir al inicio"
         >
-          <div className="relative w-8 h-8 sm:w-10 sm:h-10 rounded-full overflow-hidden border border-blue-500/30 bg-black/40 backdrop-blur-sm shadow-[0_0_15px_rgba(59,130,246,0.2)] group-hover:border-blue-400 group-hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] transition-all">
-            <Image
-              src="/logo.png"
-              alt="Logo de almap[i]"
-              fill
-              priority
-              sizes="(max-width: 640px) 32px, 40px"
-              className="object-cover scale-110 group-hover:scale-125 transition-transform duration-500"
-            />
+          <div className="flex h-8 w-8 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-full border border-blue-500/30 bg-black/40 text-[11px] font-bold tracking-tight text-white backdrop-blur-sm shadow-[0_0_15px_rgba(59,130,246,0.2)] transition-all group-hover:border-blue-400 group-hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] sm:text-xs">
+            <span className="transition-transform duration-500 group-hover:scale-125">AM</span>
           </div>
-          <span className="text-xl sm:text-2xl font-bold text-white tracking-tight group-hover:text-blue-400 transition-colors">
-            almap<span className="text-blue-500 group-hover:text-blue-300 transition-colors">[i]</span>
+          <span className="text-sm font-bold tracking-tight text-white transition-colors group-hover:text-blue-400 sm:text-base lg:text-lg">
+            Álvaro Maldonado
           </span>
         </button>
 
