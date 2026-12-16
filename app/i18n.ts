@@ -18,7 +18,7 @@ const resources = {
         status: "Available · Remote or relocation",
         headline: "Senior Backend Engineer & Tech Lead",
         chips: ["Java", "Spring Boot", "Hexagonal Architecture", "Domain-Driven Design", "Spec-Driven Development"],
-        lead: "I modernize critical financial systems, from legacy to scalable platforms. I bridge business and technology, and apply AI where it adds real value, helping teams ship faster and better.",
+        lead: "I modernize critical systems, from legacy to scalable platforms. I bridge business and technology, and apply AI where it adds real value, helping teams ship faster and better.",
         location: "Gandía, Spain",
         sticker: "{{years}} years of experience",
         download_cv: "Download CV",
@@ -27,7 +27,7 @@ const resources = {
       },
       about: {
         title: "About",
-        intro: "I started as a software engineer in Chile, and over {{years}} years I have worked across HR, legal, AI & Robotics and, above all, banking and payments. That mix taught me to understand the business before touching the code. I now live in Gandía and modernize critical financial systems, leading teams and using AI where it really adds up.",
+        intro: "I started as a software engineer in Chile, and over {{years}} years I have worked across telecommunications, HR, legal, AI and robotics, banking and payments. That mix taught me to understand the business before touching the code. I now live in Gandía and modernize critical systems, leading teams and using AI where it really adds up.",
         languages: ["Spanish · native", "English · B2"],
         cards: [
           {
@@ -595,7 +595,7 @@ const resources = {
         status: "Disponible · Remoto o relocation",
         headline: "Senior Backend Engineer & Tech Lead",
         chips: ["Java", "Spring Boot", "Arquitectura Hexagonal", "Domain-Driven Design", "Spec-Driven Development"],
-        lead: "Llevo sistemas financieros del legacy a plataformas modernas y escalables. Alineo negocio y tecnología, y aplico IA donde aporta valor real para que el equipo entregue más y mejor.",
+        lead: "Llevo sistemas críticos del legacy a plataformas modernas y escalables. Alineo negocio y tecnología, y aplico IA donde aporta valor real para que el equipo entregue más y mejor.",
         location: "Gandía, España",
         sticker: "{{years}} años de experiencia",
         download_cv: "Descargar CV",
@@ -604,7 +604,7 @@ const resources = {
       },
       about: {
         title: "Sobre mí",
-        intro: "Empecé como ingeniero de software en Chile y en {{years}} años he pasado por RRHH, legal, IA & Robótica y, sobre todo, banca y pagos. Esa mezcla me enseñó a entender el negocio antes de tocar el código. Hoy vivo en Gandía y me dedico a modernizar sistemas financieros críticos, liderando equipos y usando la IA donde de verdad suma.",
+        intro: "Empecé como ingeniero de software en Chile y en {{years}} años he pasado por telecomunicaciones, RRHH, legal, IA y robótica, banca y pagos. Esa mezcla me enseñó a entender el negocio antes de tocar el código. Hoy vivo en Gandía y me dedico a modernizar sistemas críticos, liderando equipos y usando la IA donde de verdad suma.",
         languages: ["Español · nativo", "Inglés · B2"],
         cards: [
           {

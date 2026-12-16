@@ -78,25 +78,25 @@ export default function Header() {
   const menuStyle = "bg-transparent"
 
   return (
-    <header className={`fixed top-2 xs:top-4 left-1/2 transform -translate-x-1/2 z-[9999] w-[calc(100vw-1rem)] xs:w-[calc(100vw-2rem)] sm:w-[calc(100vw-3rem)] md:w-[calc(100vw-4rem)] lg:w-[calc(100vw-6rem)] xl:w-[calc(100vw-8rem)] max-w-6xl ${headerStyle} px-3 xs:px-4 sm:px-6 py-2 sm:py-3 lg:py-4 overflow-visible rounded-xl xs:rounded-2xl ${isMenuOpen ? 'pb-4' : ''
+    <header className={`fixed top-2 xs:top-4 left-1/2 transform -translate-x-1/2 z-[9999] w-[calc(100vw-1rem)] xs:w-[calc(100vw-2rem)] sm:w-[calc(100vw-3rem)] md:w-[calc(100vw-4rem)] lg:w-[calc(100vw-1rem)] xl:w-[calc(100vw-3rem)] max-w-6xl ${headerStyle} px-3 xs:px-4 sm:px-6 lg:px-4 py-2 sm:py-3 lg:py-4 overflow-visible rounded-xl xs:rounded-2xl ${isMenuOpen ? 'pb-4' : ''
       }`}>
       <div className="flex items-center w-full justify-between gap-2">
         {/* Logo & Brand as Home Link */}
         <button
           onClick={() => scrollToSection("hero")}
-          className="flex items-center gap-2 sm:gap-3 mr-4 sm:mr-8 shrink-0 group transition-all duration-300 border-none bg-transparent p-0 cursor-pointer"
+          className="flex items-center gap-2 sm:gap-3 mr-2 sm:mr-4 lg:mr-3 shrink-0 group transition-all duration-300 border-none bg-transparent p-0 cursor-pointer"
           aria-label="Ir al inicio"
         >
           <div className="flex h-8 w-8 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-full border border-blue-500/30 bg-black/40 text-[11px] font-bold tracking-tight text-white backdrop-blur-sm shadow-[0_0_15px_rgba(59,130,246,0.2)] transition-all group-hover:border-blue-400 group-hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] sm:text-xs">
             <span className="transition-transform duration-500 group-hover:scale-125">AM</span>
           </div>
-          <span className="text-sm font-bold tracking-tight text-white transition-colors group-hover:text-blue-400 sm:text-base lg:text-lg">
+          <span className="text-sm font-bold tracking-tight text-white transition-colors group-hover:text-blue-400 sm:text-base xl:text-lg">
             Álvaro Maldonado
           </span>
         </button>
 
         {/* Desktop Navigation - Oculto en mobile */}
-        <nav className="hidden lg:flex flex-1 items-center justify-center gap-x-2 xl:gap-x-4 mx-2 xl:mx-4 text-sm xl:text-base">
+        <nav className="hidden lg:flex min-w-0 flex-1 items-center justify-center gap-x-1 xl:gap-x-2 mx-1">
           {SECTION_IDS.filter(id => id !== "hero").map((id) => (
             <button
               key={id}
@@ -104,7 +104,7 @@ export default function Header() {
                 scrollToSection(id);
                 trackNavClick(id as SiteSection, "header_desktop");
               }}
-              className={`text-gray-400 hover:text-blue-400 transition-all whitespace-nowrap px-1.5 xl:px-3 py-1.5 rounded-full ${activeSection === id ? 'font-bold text-blue-400 bg-blue-500/10 border border-blue-500/20' : ''}`}
+              className={`text-base xl:text-lg text-gray-400 hover:text-blue-400 transition-all whitespace-nowrap px-1.5 xl:px-2 py-1.5 rounded-full ${activeSection === id ? 'font-bold text-blue-400 bg-blue-500/10 border border-blue-500/20' : ''}`}
             >
               {t(`nav.${id === "hero" ? "home" : id}`)}
             </button>
@@ -113,18 +113,35 @@ export default function Header() {
 
         {/* Controles - 3 botones en mobile, 2 en desktop */}
         <div className="flex items-center gap-1 xs:gap-2 flex-shrink-0">
-          {/* Idioma - Toggle Button */}
-          <button
-            onClick={() => {
-              const nextLang = i18n.language === 'en' ? 'es' : 'en';
-              i18n.changeLanguage(nextLang);
-              trackLanguageSwitch(nextLang as 'en' | 'es');
-            }}
-            className="inline-flex items-center justify-center rounded-md text-xs font-bold transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-input bg-background hover:bg-accent hover:text-accent-foreground h-8 w-8 sm:h-9 sm:w-9 p-0"
-            aria-label={i18n.language === 'en' ? 'Switch to Spanish (currently EN)' : 'Cambiar a inglés (actualmente ES)'}
+          {/* Idioma: ES | EN, el activo queda resaltado */}
+          <div
+            role="group"
+            aria-label={i18n.language === "en" ? "Language" : "Idioma"}
+            className="inline-flex h-8 items-center rounded-[11px] border border-white/15 bg-black/20 p-[3px] transition-colors hover:border-white/30 sm:h-9"
           >
-            {i18n.language === 'en' ? 'ES' : 'EN'}
-          </button>
+            {(["es", "en"] as const).map((lang) => {
+              const active = (i18n.language === "en" ? "en" : "es") === lang
+              return (
+                <button
+                  key={lang}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => {
+                    if (active) return
+                    i18n.changeLanguage(lang)
+                    trackLanguageSwitch(lang)
+                  }}
+                  className={`rounded-lg px-2 py-1 text-[11px] font-bold leading-none transition-colors sm:px-2.5 sm:text-xs ${
+                    active
+                      ? "bg-white text-slate-950"
+                      : "text-zinc-500 hover:text-white"
+                  }`}
+                >
+                  {lang.toUpperCase()}
+                </button>
+              )
+            })}
+          </div>
 
 
 
