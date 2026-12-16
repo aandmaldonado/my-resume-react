@@ -1,7 +1,6 @@
 "use client"
 
 import { useTranslation } from "react-i18next"
-import { School } from "lucide-react"
 import GlassCard from "./ui/glass-card"
 import { motion } from "framer-motion"
 
@@ -35,10 +34,7 @@ function EducationCard({ edu }: { edu: Education }) {
             <h4 className="text-lg font-semibold text-white sm:text-xl">
               {edu.degree}
             </h4>
-            <p className="flex items-center gap-2 font-medium text-blue-400">
-              <School className="h-4 w-4 shrink-0" />
-              <span className="min-w-0">{edu.institution}</span>
-            </p>
+            <p className="font-medium text-blue-400">{edu.institution}</p>
             <p className="mt-1 text-sm text-gray-300">
               {period} · {edu.location}
             </p>

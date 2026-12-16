@@ -280,7 +280,7 @@ const resources = {
         counter: "educations",
         educations: [
           {
-            institution: "LIDR.co | AI-Powered Careers",
+            institution: "LIDR.co",
             degree: "AI4DEVS",
             period: "2025",
             location: "Spain",
@@ -857,7 +857,7 @@ const resources = {
         counter: "formaciones",
         educations: [
           {
-            institution: "LIDR.co | AI-Powered Careers",
+            institution: "LIDR.co",
             degree: "AI4DEVS",
             period: "2025",
             location: "España",
