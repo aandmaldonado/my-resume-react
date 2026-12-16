@@ -440,32 +440,17 @@ const resources = {
         ]
       },
       skills: {
-        title: "Capabilities & Stack",
-        project_management: {
-          title: "Leadership & Strategy",
-          skills: "Software Architecture, SDD, Product Engineering, API-First, Technical Leadership, Mentoring, Human-in-the-loop, Agile Development",
-        },
-        ai: {
-          title: "AI & Intelligent Systems",
-          skills:
-            "Agentic Workflows, CNN, HuggingFace, RAG, TensorFlow, LLM, LangChain, GenAI, PyTorch, OpenCV",
-        },
-        backend: {
-          title: "Architecture & Backend",
-          skills: "Hexagonal Architecture, Java, Spring Boot, DDD, FastAPI, EDA, Python, BDD, OpenAPI, TDD, NoSQL, SQL",
-        },
-        cicd: {
-          title: "Cloud & DevOps",
-          skills: "GitHub Actions, AWS, Elasticsearch, GCP, Kubernetes, Docker, Dynatrace, Jenkins, Splunk",
-        },
-        code_review: {
-          title: "Clean Code & Shift-Left",
-          skills: "SonarQube, SOLID, Veracode, Spock, ArchUnit, Karate, Fortify, Swagger, Kiuwan",
-        },
-        languages: {
-          title: "Languages",
-          skills: "Spanish Native, English B2",
-        },
+        title: "Stack",
+        groups: [
+          { title: "APIs", items: ["REST", "OpenAPI/Swagger"] },
+          { title: "Services", items: ["Java", "Spring Boot", "Python"] },
+          { title: "Development with AI", items: ["GitHub Copilot", "Cursor", "Gemini", "Antigravity"] },
+          { title: "Data", items: ["Oracle", "PostgreSQL", "MongoDB"] },
+          { title: "Quality", items: ["JUnit", "Mockito", "Spock", "Karate", "ArchUnit", "SonarQube"] },
+          { title: "Security", items: ["Fortify", "Kiuwan", "Veracode"] },
+          { title: "DevOps", items: ["Docker", "Kubernetes", "Jenkins", "GitHub Actions"] },
+          { title: "Cloud", items: ["AWS", "GCP"] },
+        ],
       },
       recommendations: {
         counter: "Professional Endorsements",
@@ -1022,32 +1007,17 @@ const resources = {
         ]
       },
       skills: {
-        title: "Capacidades y Stack Técnico",
-        project_management: {
-          title: "Liderazgo & Estrategia",
-          skills: "Arquitectura de Software, SDD, Ingeniería de Producto, API-First, Liderazgo Técnico, Mentoring, Human-in-the-loop, Desarrollo Ágil",
-        },
-        ai: {
-          title: "IA & Sistemas Inteligentes",
-          skills:
-            "Agentic Workflows, CNN, HuggingFace, RAG, TensorFlow, LLM, LangChain, GenAI, PyTorch, OpenCV",
-        },
-        backend: {
-          title: "Arquitectura & Backend",
-          skills: "Arquitectura Hexagonal, Java, Spring Boot, DDD, FastAPI, EDA, Python, BDD, OpenAPI, TDD, NoSQL, SQL",
-        },
-        cicd: {
-          title: "Cloud & DevOps",
-          skills: "GitHub Actions, AWS, Elasticsearch, GCP, Kubernetes, Docker, Dynatrace, Jenkins, Splunk",
-        },
-        code_review: {
-          title: "Clean Code & Shift-Left",
-          skills: "SonarQube, SOLID, Veracode, Spock, ArchUnit, Karate, Fortify, Swagger, Kiuwan",
-        },
-        languages: {
-          title: "Idiomas",
-          skills: "Español Nativo, Inglés B2",
-        },
+        title: "Stack",
+        groups: [
+          { title: "APIs", items: ["REST", "OpenAPI/Swagger"] },
+          { title: "Servicios", items: ["Java", "Spring Boot", "Python"] },
+          { title: "Desarrollo con IA", items: ["GitHub Copilot", "Cursor", "Gemini", "Antigravity"] },
+          { title: "Datos", items: ["Oracle", "PostgreSQL", "MongoDB"] },
+          { title: "Calidad", items: ["JUnit", "Mockito", "Spock", "Karate", "ArchUnit", "SonarQube"] },
+          { title: "Seguridad", items: ["Fortify", "Kiuwan", "Veracode"] },
+          { title: "DevOps", items: ["Docker", "Kubernetes", "Jenkins", "GitHub Actions"] },
+          { title: "Cloud", items: ["AWS", "GCP"] },
+        ],
       },
       recommendations: {
         counter: "Testimonios de Impacto",

@@ -269,8 +269,12 @@ export default function ExperienceSection() {
                           const icon = extractStackIcons([entry])[0]
                           return (
                             <li key={entry}>
-                              <span className="inline-flex max-w-full items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3 py-1.5 text-xs text-gray-200 sm:text-sm">
-                                {icon && <StackMark icon={icon} />}
+                              <span className="group inline-flex max-w-full items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3 py-1.5 text-xs text-gray-200 transition-[transform,background-color,border-color] duration-200 ease-[cubic-bezier(0.2,0.8,0.2,1)] hover:-translate-y-0.5 hover:border-blue-400/30 hover:bg-blue-400/10 sm:text-sm">
+                                {icon && (
+                                  <span className="inline-flex transition-transform duration-200 ease-[cubic-bezier(0.2,0.8,0.2,1)] group-hover:scale-[1.12] group-hover:-rotate-[4deg]">
+                                    <StackMark icon={icon} />
+                                  </span>
+                                )}
                                 <span>{entry}</span>
                               </span>
                             </li>
