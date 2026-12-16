@@ -11,7 +11,7 @@ const resources = {
         education: "Education",
         projects: "Projects",
         skills: "Stack",
-        recommendations: "Testimonials",
+        recommendations: "Recommendations",
         contact: "Contact",
       },
       hero: {
@@ -274,14 +274,17 @@ const resources = {
         ]
       },
       education: {
-        title: "Education & Specialization",
+        title: "Education",
+        studies: "Studies",
+        specialization: "Specialization",
         counter: "educations",
         educations: [
           {
             institution: "LIDR.co | AI-Powered Careers",
-            degree: "AI Engineer (AI4DEVS)",
+            degree: "AI4DEVS",
             period: "2025",
             location: "Spain",
+            group: "specialization",
             logo: "/edu/lidr.jpeg",
             concepts: [
               "Strategic application of AI across all stages of the software development lifecycle.",
@@ -295,6 +298,7 @@ const resources = {
             degree: "AI Development Bootcamp",
             period: "2025",
             location: "Spain",
+            group: "specialization",
             logo: "/edu/hackio.jpeg",
             concepts: [
               "Advanced Python programming for Artificial Intelligence and Machine Learning.",
@@ -308,6 +312,7 @@ const resources = {
             degree: "Cybersecurity Bootcamp",
             period: "2025",
             location: "Spain",
+            group: "specialization",
             logo: "/edu/thepower.jpeg",
             concepts: [
               "Understanding of fundamentals, threats, and attack vectors.",
@@ -321,6 +326,7 @@ const resources = {
             degree: "Master's Degree in Artificial Intelligence",
             period: "2020 - 2021",
             location: "Spain",
+            group: "studies",
             logo: "/edu/upc.jpeg",
             concepts: [
               "Awarded 'Best Final Project' of the graduating class.",
@@ -334,6 +340,7 @@ const resources = {
             degree: "Computer Science Engineering",
             period: "2012 - 2017",
             location: "Chile",
+            group: "studies",
             logo: "/edu/usach.jpeg",
             concepts: [
               "Awarded 'Top Student of the Graduating Class'.",
@@ -359,6 +366,7 @@ const resources = {
             degree: "Computer Engineering",
             period: "2006 - 2010",
             location: "Chile",
+            group: "studies",
             logo: "/edu/inacap.jpeg",
             concepts: [
               "Development of comprehensive software solutions.",
@@ -453,7 +461,7 @@ const resources = {
         ],
       },
       recommendations: {
-        counter: "Professional Endorsements",
+        counter: "Recommendations",
         list: [
           {
             name: "Jesus Garcia",
@@ -578,7 +586,7 @@ const resources = {
         education: "Formación",
         projects: "Proyectos",
         skills: "Stack",
-        recommendations: "Testimonios",
+        recommendations: "Recomendaciones",
         contact: "Contacto",
       },
       hero: {
@@ -841,14 +849,17 @@ const resources = {
         ]
       },
       education: {
-        title: "Formación y Especialización",
+        title: "Formación",
+        studies: "Estudios",
+        specialization: "Especialización",
         counter: "formaciones",
         educations: [
           {
             institution: "LIDR.co | AI-Powered Careers",
-            degree: "AI Engineer (AI4DEVS)",
+            degree: "AI4DEVS",
             period: "2025",
             location: "España",
+            group: "specialization",
             logo: "/edu/lidr.jpeg",
             concepts: [
               "Aplicación estratégica de IA en todas las etapas del ciclo de vida del software.",
@@ -862,6 +873,7 @@ const resources = {
             degree: "Bootcamp en Desarrollo de IA",
             period: "2025",
             location: "España",
+            group: "specialization",
             logo: "/edu/hackio.jpeg",
             concepts: [
               "Programación avanzada en Python para Inteligencia Artificial y Machine Learning.",
@@ -875,6 +887,7 @@ const resources = {
             degree: "Bootcamp en Ciberseguridad",
             period: "2025",
             location: "España",
+            group: "specialization",
             logo: "/edu/thepower.jpeg",
             concepts: [
               "Comprensión de fundamentos, amenazas y vectores de ataque.",
@@ -888,6 +901,7 @@ const resources = {
             degree: "Máster en Inteligencia Artificial",
             period: "2020 - 2021",
             location: "España",
+            group: "studies",
             logo: "/edu/upc.jpeg",
             concepts: [
               "Reconocimiento al 'Mejor Proyecto de Fin de Máster' de la promoción.",
@@ -901,6 +915,7 @@ const resources = {
             degree: "Ingeniería Civil en Informática",
             period: "2012 - 2017",
             location: "Chile",
+            group: "studies",
             logo: "/edu/usach.jpeg",
             concepts: [
               "Reconocimiento como 'Mejor Alumno de la Promoción'.",
@@ -926,6 +941,7 @@ const resources = {
             degree: "Ingeniería en Informática",
             period: "2006 - 2010",
             location: "Chile",
+            group: "studies",
             logo: "/edu/inacap.jpeg",
             concepts: [
               "Desarrollo de soluciones de software integrales.",
@@ -1020,7 +1036,7 @@ const resources = {
         ],
       },
       recommendations: {
-        counter: "Testimonios de Impacto",
+        counter: "Recomendaciones",
         list: [
           {
             name: "Jesus Garcia",
