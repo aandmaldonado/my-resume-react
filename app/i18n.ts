@@ -386,7 +386,7 @@ const resources = {
           {
             id: "facultades",
             title: "Motor de Facultades",
-            subtitle: "Imagemaker for Banco de Chile",
+            subtitle: "Banco de Chile",
             sector: "Banking",
             year: "2023",
             icon: "scale",
@@ -438,7 +438,7 @@ const resources = {
           {
             id: "acuamattic",
             title: "AcuaMattic",
-            subtitle: "Neurogenesis",
+            subtitle: "Neurogenesis IA Technologies",
             sector: "AI",
             year: "2021",
             icon: "brain",
@@ -966,7 +966,7 @@ const resources = {
           {
             id: "facultades",
             title: "Motor de Facultades",
-            subtitle: "Imagemaker para Banco de Chile",
+            subtitle: "Banco de Chile",
             sector: "Banca",
             year: "2023",
             icon: "scale",
@@ -1018,7 +1018,7 @@ const resources = {
           {
             id: "acuamattic",
             title: "AcuaMattic",
-            subtitle: "Neurogenesis",
+            subtitle: "Neurogenesis IA Technologies",
             sector: "IA",
             year: "2021",
             icon: "brain",
