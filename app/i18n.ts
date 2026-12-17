@@ -378,72 +378,75 @@ const resources = {
         ]
       },
       projects: {
-        title: "Featured Projects",
-        counter: "projects",
-        more_info: "More Info",
-        external_link: "External Link",
-        github_repo: "GitHub",
-        close: "Back",
+        title: "Featured projects",
+        challenge: "The challenge",
+        solution: "The solution",
+        proves: "What I bring",
         projects: [
           {
-            title: "AcuaMattic",
-            description: "AI & Robotics for Aquariums. This project aimed to create a tool to facilitate responsible aquarium ownership, blending AI with social and environmental well-being.",
-            contents: [
-              "As CTO, I led the creation of the AI system from conception through to the initial integration phases. My role encompassed building a proprietary dataset (+10,000 images) and training a high-accuracy CNN model (92% accuracy), defining the architecture for its future integration with a robot prototype.",
-              "The system was designed to provide users with personalized, data-driven care recommendations, demonstrating the application of complex AI in a product with a clear purpose."
-            ],
-            externalLink: "https://www.elconfidencialdigital.com/monarquia/articulo/an/como-evitar-muerte-miles-millones-peces/20211105193248069486.html",
-            githubRepo: ""
+            id: "facultades",
+            title: "Motor de Facultades",
+            subtitle: "Imagemaker for Banco de Chile",
+            sector: "Banking",
+            year: "2023",
+            icon: "scale",
+            challenge: "One of the modules in the account onboarding for SME clients. To know which powers each client had, that is, which operations they could do with the bank (from opening checking accounts to operating in foreign trade), the bank reviewed their bylaws manually: about 48 hours per client.",
+            solution: "A proof of concept compared the OCR of AWS, Adobe and OCI, but in the end PDFBox was enough. I took part in the design and developed the microservice in Java with Spring Boot: it extracted the bylaws text, detected its legal clauses against a catalog in the database and returned the associated powers, from more than 70 banking operations. Each run was traced.",
+            proves: "I can take a business problem through to a backend service, comparing options before choosing the technology.",
+            metric: "~48 h of manual review → < 3 s of automatic response",
+            flow: ["SME client documentation", "PoC: AWS, Adobe and OCI", "PDF reading with PDFBox", "Java microservice", "Detected legal clauses", "The client's powers"]
           },
           {
-            title: "JuezSW",
-            description: "AI for Insolvency Administration. This system assists companies facing insolvency, who must generate complex liquidation plans that adhere to strict legal regulations for submission in court.",
-            contents: [
-              "My contribution focused on defining the architecture for a two-stage AI system: creating a dataset by analyzing a legal corpus, and designing an NLP model capable of interpreting legislation to generate the plans.",
-              "The concept was designed to drastically reduce plan creation time and ensure regulatory compliance, facilitating efficient and legally sound auction processes."
-            ],
-            externalLink: "https://digitalfinanzas.com/estilo-de-vida/la-tormenta-perfecta-esta-a-punto-de-llegar-a-espana/",
-            githubRepo: ""
-          },
-          {
-            title: "Faculty Engine",
-            description: "AI-Powered Legal Analysis. A banking solution designed to accelerate the analysis of legal documents to customize product offerings for SME clients.",
-            contents: [
-              "I led a Proof of Concept (PoC) applying NLP and Computer Vision techniques to automatically extract and analyze information from PDFs.",
-              "The PoC demonstrated a radical improvement in processing efficiency, enabling faster, more accurate data-driven business decision-making."
-            ],
-            externalLink: "",
-            githubRepo: ""
-          },
-          {
+            id: "time-attendance",
             title: "Time & Attendance",
-            description: "Corporate HR System. A multi-country digital attendance platform for Falabella Group, which needed to modernize attendance tracking for over 50,000 employees and gain better operational insights.",
-            contents: [
-              "As Technical Lead, I orchestrated the full product lifecycle, from decomposing legacy systems to designing an event-driven, microservices-based architecture and integrating with a SaaS provider.",
-              "The system significantly improved operational efficiency in shift management and KPI tracking (absenteeism, overtime), while enhancing the employee experience."
-            ],
-            externalLink: "",
-            githubRepo: ""
+            subtitle: "Falabella",
+            sector: "HR",
+            year: "2022–2023",
+            icon: "clock",
+            challenge: "Grupo Falabella's attendance system was an on-premise legacy system that payroll and the document manager depended on. Punches reached the central system in hourly loads, with a nightly consolidation in case one was missed, and store managers reported queues at clock-in.",
+            solution: "I mapped the current system across the whole group, designed the solution and led the team that built it: an attendance API with stable contracts, a layer per vendor and events on GCP Pub/Sub, integrated with payroll, shift schedules and the document manager. The migration was planned in waves, in parallel with the legacy system, and when the vendor pulled out, the change stayed confined to its layer.",
+            proves: "I can make sense of a legacy system full of dependencies and design how to migrate it without interrupting operations.",
+            metric: "~23,700 employees in Chile, Peru and Colombia, without stopping the attendance process",
+            flow: ["Legacy system", "Current-system survey", "Hexagonal design and a layer per vendor", "Events on GCP Pub/Sub", "Built by the team", "Migration in waves, in parallel"]
           },
           {
-            title: "Transbank Migration",
-            description: "Banking Backoffice Modernization. Transbank's transactional back-office system required a major overhaul to improve maintainability, performance, and security in a high-volume environment.",
-            contents: [
-              "I played a key role in migrating the legacy platform to a modern microservices architecture (Java), designing high-availability solutions for over 1 million daily transactions.",
-              "The migration resulted in a more efficient, scalable, and secure platform, significantly reducing technical debt and operational risks for the client."
-            ],
-            externalLink: "https://www.youtube.com/watch?v=Nu-q-zOvibA",
-            githubRepo: ""
+            id: "bci-core-tarjetas",
+            title: "Card processor migration",
+            subtitle: "BCI",
+            sector: "Banking",
+            year: "2024–present",
+            icon: "credit-card",
+            challenge: "BCI was replacing the processor of its credit cards to guarantee operational continuity and modernize the integration, for individual, corporate and SME clients on app and web.",
+            solution: "I went through the end-to-end analysis and design and through the layers that consume the new vendor's API: internal libraries, the business layer and orchestrators, which is where I focused at the end. We built them as Java microservices with DDD and hexagonal architecture. On my own initiative I set up a specification-driven development flow with AI, which made my deliveries about 30% faster.",
+            proves: "I integrate critical third-party systems without the change leaking to the rest, and I use AI inside the development process itself.",
+            metric: "More than 150 features and 17 channels migrated to the new processor",
+            flow: ["App and web", "Existing BFFs", "Orchestrators", "Business layer", "Internal libraries", "New vendor API"]
           },
           {
-            title: "Andes Online",
-            description: "Payment Platform Transformation. A strategic project to modernize a credit card processing platform to ensure operational continuity and strengthen market position.",
-            contents: [
-              "As an Integration Specialist, I am leading the backend modernization, designing a resilient microservices architecture and ensuring seamless integration between legacy systems and the new platform.",
-              "As a project currently in development, my current role focuses on ensuring the integration is successful and scalable, with the goal of enhancing operational efficiency and the customer experience."
-            ],
-            externalLink: "",
-            githubRepo: ""
+            id: "transbank",
+            title: "Modernization of Webpay voids",
+            subtitle: "Transbank",
+            sector: "Payments",
+            year: "2019–2021",
+            icon: "banknote",
+            challenge: "Webpay voids went through a critical monolithic system that had to comply with PCI. It had to be modernized without putting payments at risk.",
+            solution: "Inside the team I developed the voids system and took part in the move from the monolith to microservices, until I became the technical reference for the system. With no pipeline in place, secure code analysis with Fortify and Kiuwan, according to OWASP and PCI-DSS, became a fixed step before every delivery.",
+            proves: "I modernize regulated, high-volume systems, and I put security into the process instead of leaving it for the end.",
+            metric: "~50% fewer critical vulnerabilities in Fortify and Kiuwan",
+            flow: ["Monolith", "Voids microservices", "Secure code analysis", "Production"]
+          },
+          {
+            id: "acuamattic",
+            title: "AcuaMattic",
+            subtitle: "Neurogenesis",
+            sector: "AI",
+            year: "2021",
+            icon: "brain",
+            challenge: "Identify aquarium fish species with computer vision when no suitable public dataset existed: it had to be built from scratch from videos and images.",
+            solution: "I created the curation pipelines on AWS that turned the collected videos and images into a labeled dataset, with S3, MediaConvert and SageMaker to extract, label and crop the frames. Then I designed, trained and evaluated the CNN model and tested its inference.",
+            proves: "I cover an applied AI project end to end: from the raw data to the evaluated model.",
+            metric: "93.6% accuracy across 50 species",
+            flow: ["Fish videos and images", "Upload to S3", "Processing with MediaConvert", "Frames labeled in SageMaker", "Curated dataset", "Evaluated CNN model"]
           }
         ]
       },
@@ -956,71 +959,74 @@ const resources = {
       },
       projects: {
         title: "Proyectos destacados",
-        counter: "proyectos",
-        more_info: "Más Info",
-        external_link: "Link Externo",
-        github_repo: "GitHub",
-        close: "Volver",
+        challenge: "El reto",
+        solution: "La solución",
+        proves: "Lo que aporto",
         projects: [
           {
-            title: "AcuaMattic",
-            description: "IA y Robótica para Acuarios. Este proyecto buscaba crear una herramienta para facilitar la tenencia responsable de acuarios, uniendo la IA con el bienestar social y medioambiental.",
-            contents: [
-              "Como CTO, lideré la creación del sistema de IA desde la concepción hasta las fases iniciales de integración. Mi rol abarcó la creación de un dataset propio (+10.000 imágenes) y el entrenamiento de un modelo CNN (92% de precisión), definiendo la arquitectura para su futura integración con un prototipo de robot.",
-              "El sistema fue diseñado para ofrecer recomendaciones de cuidado personalizadas y basadas en datos, demostrando la aplicación de IA compleja en un producto con un propósito claro."
-            ],
-            externalLink: "https://www.elconfidencialdigital.com/monarquia/articulo/an/como-evitar-muerte-miles-millones-peces/20211105193248069486.html",
-            githubRepo: ""
-          },
-          {
-            title: "JuezSW",
-            description: "IA para Administración Concursal. Este sistema asiste a empresas en suspensión de pagos, que necesitan generar complejos planes de liquidación cumpliendo con una estricta normativa legal para ser presentados ante un juez.",
-            contents: [
-              "Participé en la fase de concepción y diseño, definiendo la arquitectura de un sistema de IA de dos fases: la creación de un dataset mediante el análisis de un corpus legal, y el diseño de un modelo de NLP capaz de interpretar la legislación para generar los planes.",
-              "El concepto fue diseñado para reducir drásticamente el tiempo de elaboración de planes y garantizar el cumplimiento normativo, facilitando procesos de subasta eficientes y legalmente sólidos."
-            ],
-            externalLink: "https://digitalfinanzas.com/estilo-de-vida/la-tormenta-perfecta-esta-a-punto-de-llegar-a-espana/",
-            githubRepo: ""
-          },
-          {
+            id: "facultades",
             title: "Motor de Facultades",
-            description: "Análisis Legal con IA. Una solución bancaria diseñada para acelerar el análisis de documentos legales y así personalizar la oferta de productos a clientes del sector PYME.",
-            contents: [
-              "Lideré una Prueba de Concepto (PoC) aplicando técnicas de NLP y Visión por Computador para extraer y analizar automáticamente la información de los PDFs.",
-              "La PoC demostró una mejora radical en la eficiencia del procesamiento, permitiendo una toma de decisiones de negocio más rápida y precisa basada en datos."
-            ],
-            externalLink: "",
-            githubRepo: ""
+            subtitle: "Imagemaker para Banco de Chile",
+            sector: "Banca",
+            year: "2023",
+            icon: "scale",
+            challenge: "Uno de los módulos del onboarding de cuentas para clientes PYME. Para saber qué facultades tenía cada cliente, es decir, qué operaciones podía hacer con el banco (de contratar cuentas corrientes a operar en comercio exterior), el banco revisaba manualmente su estatuto: unas 48 horas por cliente.",
+            solution: "Una PoC comparó el OCR de AWS, Adobe y OCI, pero al final bastó con PDFBox. Participé en el diseño y desarrollé el microservicio en Java con Spring Boot: extraía el texto del estatuto, detectaba sus cláusulas legales contra un catálogo en base de datos y devolvía las facultades asociadas, de entre más de 70 operaciones bancarias. Cada procesamiento quedaba trazado.",
+            proves: "Sé llevar un problema de negocio a un servicio backend, comparando opciones antes de elegir la tecnología.",
+            metric: "~48 h de revisión manual → < 3 s de respuesta automática",
+            flow: ["Documentación del cliente PYME", "PoC: AWS, Adobe y OCI", "Lectura del PDF con PDFBox", "Microservicio Java", "Cláusulas legales detectadas", "Facultades del cliente"]
           },
           {
+            id: "time-attendance",
             title: "Time & Attendance",
-            description: "Sistema Corporativo de RRHH. Una plataforma de asistencia digital multi-país para el Grupo Falabella, que necesitaba modernizar su seguimiento de asistencia para más de 50.000 empleados y obtener mejores insights operativos.",
-            contents: [
-              "Como Líder Técnico, orquesté el ciclo de vida completo del producto, desde la descomposición de sistemas legados hasta el diseño de una arquitectura de microservicios basada en eventos y la integración con un proveedor SaaS.",
-              "El sistema mejoró significativamente la eficiencia operativa en la gestión de turnos y el seguimiento de KPIs (ausentismo, horas extras), mientras mejoraba la experiencia del empleado."
-            ],
-            externalLink: "",
-            githubRepo: ""
+            subtitle: "Falabella",
+            sector: "RRHH",
+            year: "2022–2023",
+            icon: "clock",
+            challenge: "El sistema de asistencia de Grupo Falabella era un legado on-premise del que dependían la nómina y el gestor documental. Las marcas llegaban al sistema central en cargas cada hora, con un consolidado nocturno por si se perdía alguna, y los jefes de tienda reportaban filas al marcar.",
+            solution: "Hice el levantamiento del sistema actual en todo el grupo, diseñé la solución y lideré al equipo que la construyó: una API de asistencia con contratos estables, una capa por proveedor y eventos en GCP Pub/Sub, integrada con la nómina, las mallas de turno y el gestor documental. La migración se planificó por olas, en paralelo con el legado, y cuando el proveedor se retiró, el cambio quedó acotado a su capa.",
+            proves: "Sé ordenar un sistema legado lleno de dependencias y diseñar cómo migrarlo sin cortar la operación.",
+            metric: "~23.700 colaboradores en Chile, Perú y Colombia, sin detener el proceso de asistencia",
+            flow: ["Sistema legado", "Levantamiento del sistema actual", "Diseño hexagonal y capa por proveedor", "Eventos en GCP Pub/Sub", "Construcción del equipo", "Migración por olas, en paralelo"]
           },
           {
-            title: "Migración Transbank",
-            description: "Modernización de Backoffice Bancario. El sistema de backoffice transaccional de Transbank requería una revisión mayor para mejorar la mantenibilidad, el rendimiento y la seguridad en un entorno de alto volumen.",
-            contents: [
-              "Jugué un papel clave en la migración del sistema legado a una arquitectura moderna de microservicios (Java), diseñando soluciones de alta disponibilidad para más de 1 millón de transacciones diarias.",
-              "La migración resultó en una plataforma más eficiente, escalable y segura, reduciendo significativamente la deuda técnica y los riesgos operativos para el cliente."
-            ],
-            externalLink: "https://www.youtube.com/watch?v=Nu-q-zOvibA",
-            githubRepo: ""
+            id: "bci-core-tarjetas",
+            title: "Migración de la procesadora de tarjetas",
+            subtitle: "BCI",
+            sector: "Banca",
+            year: "2024–hoy",
+            icon: "credit-card",
+            challenge: "BCI sustituía la procesadora de sus tarjetas de crédito para garantizar la continuidad operativa y modernizar la integración, para clientes personas, empresas y PYME en app y web.",
+            solution: "Pasé por el análisis y el diseño de punta a punta y por las capas que consumen la API del nuevo proveedor: librerías internas, capa de negocio y orquestadores, que es donde me centré al final. Las desarrollamos como microservicios Java con DDD y arquitectura hexagonal. Por iniciativa propia monté un flujo de desarrollo guiado por especificaciones con IA, que hizo mis entregas un ~30 % más rápidas.",
+            proves: "Integro sistemas críticos de terceros sin que el cambio se filtre al resto, y uso la IA dentro del propio proceso de desarrollo.",
+            metric: "Más de 150 funcionalidades y 17 canales migrados a la nueva procesadora",
+            flow: ["App y web", "BFF existentes", "Orquestadores", "Capa de negocio", "Librerías internas", "API del nuevo proveedor"]
           },
           {
-            title: "Andes Online",
-            description: "Transformación de Plataforma de Pagos. Un proyecto estratégico para modernizar la plataforma de procesamiento de tarjetas y asegurar la continuidad operativa en el mercado.",
-            contents: [
-              "Como Especialista en Integración, estoy liderando la modernización del backend, diseñando una arquitectura de microservicios resiliente y asegurando la integración fluida entre los sistemas legados y la nueva plataforma.",
-              "Como proyecto actualmente en desarrollo, mi rol se centra en garantizar que la integración sea exitosa y escalable, con el objetivo de mejorar la eficiencia operativa y la experiencia del cliente."
-            ],
-            externalLink: "",
-            githubRepo: ""
+            id: "transbank",
+            title: "Modernización de anulaciones Webpay",
+            subtitle: "Transbank",
+            sector: "Pagos",
+            year: "2019–2021",
+            icon: "banknote",
+            challenge: "Las anulaciones de Webpay pasaban por un sistema monolítico crítico que debía cumplir PCI. Había que modernizarlo sin poner en riesgo los pagos.",
+            solution: "Dentro del equipo desarrollé el sistema de anulaciones y participé en el paso del monolito a microservicios, hasta convertirme en el referente técnico del sistema. Como no había pipeline, el análisis de código seguro con Fortify y Kiuwan, según OWASP y PCI-DSS, pasó a ser un paso fijo antes de cada entrega.",
+            proves: "Modernizo sistemas regulados y de alto volumen, y meto la seguridad en el proceso en lugar de dejarla para el final.",
+            metric: "~50 % menos de vulnerabilidades críticas en Fortify y Kiuwan",
+            flow: ["Monolito", "Microservicios de anulaciones", "Análisis de código seguro", "Producción"]
+          },
+          {
+            id: "acuamattic",
+            title: "AcuaMattic",
+            subtitle: "Neurogenesis",
+            sector: "IA",
+            year: "2021",
+            icon: "brain",
+            challenge: "Identificar especies de peces de acuario con visión artificial cuando no existía un dataset público adecuado: había que construirlo desde cero a partir de vídeos e imágenes.",
+            solution: "Creé en AWS los pipelines de curado que convertían los vídeos e imágenes recolectados en un dataset etiquetado, con S3, MediaConvert y SageMaker para extraer, etiquetar y recortar los frames. Después diseñé, entrené y evalué el modelo CNN y probé su inferencia.",
+            proves: "Cubro un proyecto de IA aplicada de principio a fin: de los datos en bruto al modelo evaluado.",
+            metric: "93,6 % de accuracy sobre 50 especies",
+            flow: ["Vídeos e imágenes de peces", "Carga en S3", "Procesado con MediaConvert", "Frames etiquetados en SageMaker", "Dataset curado", "Modelo CNN evaluado"]
           }
         ]
       },
