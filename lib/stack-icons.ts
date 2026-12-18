@@ -28,6 +28,7 @@ import {
   siKubernetes,
   siMicropython,
   siMongodb,
+  siNodedotjs,
   siNumpy,
   siOpenapiinitiative,
   siOpencv,
@@ -47,6 +48,7 @@ import {
   siSubversion,
   siSwagger,
   siTensorflow,
+  siTypescript,
   type SimpleIcon,
 } from "simple-icons"
 
@@ -100,6 +102,8 @@ const ICON_DEFS: { pattern: RegExp; def: IconDef }[] = [
   { pattern: /\bscipy\b/i, def: { id: "scipy", alt: "SciPy", icon: siScipy } },
   { pattern: /\bmicropython\b/i, def: { id: "micropython", alt: "MicroPython", icon: siMicropython, hex: "#F8FAFC" } },
   { pattern: /\braspberry\s*pi\b/i, def: { id: "raspberrypi", alt: "Raspberry Pi", icon: siRaspberrypi } },
+  { pattern: /\bnode\.?js\b/i, def: { id: "nodejs", alt: "Node.js", icon: siNodedotjs } },
+  { pattern: /\btypescript\b/i, def: { id: "typescript", alt: "TypeScript", icon: siTypescript } },
   { pattern: /\bpython\b/i, def: { id: "python", alt: "Python", icon: siPython } },
   { pattern: /\bfastapi\b/i, def: { id: "fastapi", alt: "FastAPI", icon: siFastapi } },
   { pattern: /\bpytorch\b/i, def: { id: "pytorch", alt: "PyTorch", icon: siPytorch } },

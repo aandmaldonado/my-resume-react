@@ -63,38 +63,30 @@ const resources = {
             logo: "/exp/inadvance.jpeg",
             industry: "Banking",
             achievements: [
-              "Contributed to BCI's credit card core migration from Nexus to Minsait (150+ features), from end-to-end analysis through to production.",
-              "Turned complex financial requirements into Java/Spring Boot microservices using DDD and hexagonal architecture, integrating the new vendor's APIs.",
+              "Contributed to BCI's credit card processor migration (more than 150 features and 17 channels), on the online side for individual, corporate and SME clients.",
+              "Took part in the end-to-end analysis and design, and built the layers that consume the new vendor's API (internal libraries, business layer and orchestrators) as Java/Spring Boot microservices with DDD and hexagonal architecture.",
               "Safeguarded quality before every release with shift-left testing (unit tests, SonarQube, Veracode) and CI/CD.",
-              "Championed Spec-Driven Development with AI (GitHub Copilot, Gemini, Antigravity) on my own initiative, speeding up my delivery by around 30%.",
-              "Automated the workflow with MCPs (Jira, Confluence, GitHub) and custom skills covering E2E analysis, specs, development, testing and solution documentation."
+              "On my own initiative I set up an AI-assisted spec-driven development flow (GitHub Copilot, Gemini, Antigravity), automated with MCPs (Jira, Confluence, GitHub) and custom skills, which made my deliveries ~30% faster."
             ],
             stack: [
               "Java",
               "Spring Boot",
-              "JPA/Hibernate",
               "PostgreSQL",
               "MongoDB",
               "GitHub Copilot",
               "Gemini",
               "Antigravity",
-              "SonarQube",
-              "Veracode",
               "Spock",
               "Karate",
               "ArchUnit",
-              "GitHub Actions",
-              "Jenkins",
-              "Azure DevOps",
+              "SonarQube",
+              "Veracode",
+              "OAuth2",
               "Docker",
               "Kubernetes",
-              "Splunk",
-              "Dynatrace",
-              "Swagger/OpenAPI",
-              "OAuth2",
-              "JWT",
-              "Gradle",
-              "Mockito"
+              "Jenkins",
+              "GitHub Actions",
+              "Dynatrace"
             ]
           },
           {
@@ -105,34 +97,24 @@ const resources = {
             logo: "/exp/imagemaker.jpeg",
             industry: "Banking",
             achievements: [
-              "Evaluated AWS, GCP, Azure and OCI AI services (OCR and document extraction) through PoCs to automate legal document analysis for Banco de Chile's SME clients.",
-              "Automated product recommendations from legal documents using AWS AI services integrated into Java, cutting analysis time from 48 hours to 3 seconds.",
-              "Built Java/Spring Boot microservices with shift-left testing and CI/CD deployments."
+              "Evaluated the OCR of AWS, Adobe PDF Services and OCI in a PoC to read the articles of association of Banco de Chile's SME clients; in the end PDFBox was enough.",
+              "Built in Java/Spring Boot the powers microservice for the SME account onboarding: it extracted the text of the articles, stored it in the database and matched their legal clauses against a catalog of 70+ powers.",
+              "Took part in the design and built it with shift-left testing and CI/CD, taking the review from ~48 h of manual work to an automated response in < 3 s."
             ],
             stack: [
               "Java",
               "Spring Boot",
-              "JPA/Hibernate",
               "Oracle DB",
-              "Python",
-              "FastAPI",
               "GitHub Copilot",
+              "JUnit",
               "SonarQube",
               "Veracode",
-              "JUnit",
-              "Mockito",
-              "Bamboo",
-              "Bitbucket",
-              "AWS",
+              "OAuth2",
               "Docker",
               "Kubernetes",
-              "Splunk",
-              "Dynatrace",
-              "Elasticsearch",
-              "Swagger/OpenAPI",
-              "OAuth2",
-              "JWT",
-              "Maven"
+              "Bamboo",
+              "AWS",
+              "Dynatrace"
             ]
           },
           {
@@ -143,26 +125,24 @@ const resources = {
             logo: "/exp/falabella.jpeg",
             industry: "HR",
             achievements: [
-              "Led the migration of the corporate attendance system (50,000+ employees across LATAM), decoupling its data from the legacy system and integrating it with an external vendor's SaaS.",
-              "Analyzed the legacy system to map dependencies and define the data decoupling strategy, ensuring service continuity throughout the migration.",
-              "Designed the integration with hexagonal architecture, DDD and event-driven design (Kafka, GCP Pub/Sub) to asynchronously sync employee data and work schedules."
+              "Mapped Grupo Falabella's legacy attendance system, designed the solution and led the team that built it in Node.js/TypeScript.",
+              "Designed an attendance API with stable contracts, a layer per vendor and events on GCP Pub/Sub and Kafka, integrated with employee master data, payroll, shift schedules and the document manager.",
+              "Designed the solution to run alongside the legacy system during the wave-based migration, without stopping the attendance process: the first wave reached ~23,700 employees in Chile, Peru and Colombia."
             ],
             stack: [
-              "Java",
-              "Spring Boot",
+              "Node.js",
+              "TypeScript",
               "PL/SQL",
               "Oracle DB",
-              "Apache Kafka",
-              "GCP",
-              "Pub/Sub",
-              "Swagger/OpenAPI",
               "GitHub Copilot",
               "SonarQube",
-              "GitLab",
+              "OAuth2",
               "Docker",
               "Kubernetes",
-              "OAuth2",
-              "JWT"
+              "GitLab",
+              "GCP",
+              "Pub/Sub",
+              "Apache Kafka"
             ]
           },
           {
@@ -173,30 +153,20 @@ const resources = {
             logo: "/exp/neurogenesis.jpeg",
             industry: "AI",
             achievements: [
-              "Built a proprietary ornamental fish dataset for the computer vision system, using a curation pipeline for raw images and video, since no public dataset existed.",
-              "Developed a 30-species CNN classifier with 92% accuracy, validated in a pilot.",
-              "Prototyped training and inference on AWS (SageMaker, Rekognition) to assess the path to production.",
-              "Led 7 AI and DevOps projects delivered by 50+ master's students, setting technical guidelines and overseeing execution."
+              "Built from scratch on AWS a computer vision data curation pipeline that turned raw videos and images into a labeled dataset: object detection with Rekognition and automatic cropping with OpenCV from its bounding boxes.",
+              "Designed, trained and evaluated on SageMaker a multi-class CNN classification model, reaching 93.6% accuracy across 50 classes, and tested its inference.",
+              "Prepared and supervised 7 AI, DevOps and other projects that Neurogenesis provided as master's final projects at INESDI (formerly Three Points): wrote the briefs with context and goals, organized the tasks on Kanban and reviewed the deliverables of around 30 students."
             ],
             stack: [
               "Python",
               "PyTorch",
               "TensorFlow",
-              "Keras",
               "OpenCV",
-              "Hugging Face",
               "Scikit-Learn",
-              "NumPy",
-              "Pandas",
-              "Matplotlib",
-              "Seaborn",
-              "SciPy",
+              "GitHub Copilot",
               "AWS",
               "SageMaker",
-              "Rekognition",
-              "Jupyter Notebook",
-              "Raspberry Pi Pico",
-              "MicroPython"
+              "Rekognition"
             ]
           },
           {
@@ -205,27 +175,22 @@ const resources = {
             period: "2019 - 2021",
             location: "Chile",
             logo: "/exp/nttdata.jpeg",
-            industry: "Banking",
+            industry: "Payments",
             achievements: [
-              "Developed, as part of a team, Transbank's Webpay transaction reversal system (Java/Spring Boot), handling 1M+ operations per day.",
-              "Cut critical vulnerabilities by nearly 50% by applying OWASP and PCI-DSS practices, with secure code analysis (Fortify, Kiuwan) before every delivery.",
-              "Participated in the migration from monoliths to microservices and became the system's go-to technical reference until the project closed."
+              "Built Java/Spring Boot features for Transbank's Webpay voids system, a critical PCI-DSS payment service.",
+              "Introduced secure code analysis with Fortify and Kiuwan, following OWASP and PCI-DSS, as a fixed step before every release, cutting critical vulnerabilities by ~50%.",
+              "Took part in the migration from the monolith to microservices and became the system's technical reference."
             ],
             stack: [
               "Java",
               "Spring Boot",
               "Spring Batch",
-              "JPA/Hibernate",
-              "JUnit",
-              "Mockito",
               "Oracle DB",
-              "Swagger/OpenAPI",
-              "JWT",
+              "JUnit",
               "SonarQube",
               "Fortify",
               "Kiuwan",
-              "GitLab",
-              "Maven"
+              "GitLab"
             ]
           },
           {
@@ -236,15 +201,14 @@ const resources = {
             logo: "/exp/falabella.jpeg",
             industry: "HR",
             achievements: [
-              "Built new modules and enhancements for the corporate HR and payroll system used by more than 50,000 employees.",
-              "Integrated internal HR applications with other corporate systems so day-to-day work ran through one set of tools.",
-              "Worked with business users to capture requirements and turn them into specifications and shipped features."
+              "Built new modules and enhancements for Grupo Falabella's corporate HR and Payroll System.",
+              "Integrated internal HR applications with other corporate systems to unify operations.",
+              "Gathered requirements from business users and turned them into specifications and deliverables."
             ],
             stack: [
               "Java",
               "Oracle DB",
               "PL/SQL",
-              "SVN",
               "Shell Script",
               "Control-M",
               "Apache Tomcat"
@@ -258,16 +222,15 @@ const resources = {
             logo: "/exp/nttdata.jpeg",
             industry: "Telecom",
             achievements: [
-              "Built backend components for large-scale telecom projects.",
-              "Helped migrate services on Movistar Chile's private customer portal, a high-traffic system that stayed available around the clock with no downtime.",
-              "Built self-service features so customers could handle routine requests online, taking pressure off the support channels."
+              "Built Java portlets for Movistar Chile's private customer portal, a high-traffic 24/7 platform, from backend integration to the web layer.",
+              "Took part in migrating the portal's services using two parallel clusters, gradually shifting traffic from the old system to the new one.",
+              "Built self-service features so customers could complete on the portal requests that previously required a call or a ticket."
             ],
             stack: [
               "Java",
               "Oracle DB",
               "IBM WebSphere",
               "Oracle WebLogic",
-              "SVN",
               "SonarQube"
             ]
           }
@@ -643,38 +606,30 @@ const resources = {
             logo: "/exp/inadvance.jpeg",
             industry: "Banca",
             achievements: [
-              "Participé en la migración del core de tarjetas de crédito de BCI de Nexus a Minsait (más de 150 funcionalidades), desde el análisis E2E hasta producción.",
-              "Traduje requisitos financieros complejos a microservicios Java/Spring Boot con DDD y arquitectura hexagonal, integrando las APIs del nuevo proveedor.",
+              "Participé en la migración de la procesadora de tarjetas de crédito de BCI (más de 150 funcionalidades y 17 canales), en la parte online para personas, empresas y PYME.",
+              "Participé en el análisis y el diseño E2E y desarrollé las capas que consumen la API del nuevo proveedor (librerías internas, capa de negocio y orquestadores) como microservicios Java/Spring Boot con DDD y arquitectura hexagonal.",
               "Aseguré la calidad antes de cada despliegue con shift-left testing (tests unitarios, SonarQube, Veracode) y CI/CD.",
-              "Impulsé por iniciativa propia el Spec-Driven Development con IA (GitHub Copilot, Gemini, Antigravity), acelerando mis entregas en torno a un 30%.",
-              "Automaticé el ciclo con MCPs (Jira, Confluence, GitHub) y skills propias: análisis E2E, spec, desarrollo, tests y documentación de la solución."
+              "Por iniciativa propia monté un flujo de desarrollo guiado por especificaciones con IA (GitHub Copilot, Gemini, Antigravity), automatizado con MCPs (Jira, Confluence, GitHub) y skills propias, que hizo mis entregas un ~30 % más rápidas."
             ],
             stack: [
               "Java",
               "Spring Boot",
-              "JPA/Hibernate",
               "PostgreSQL",
               "MongoDB",
               "GitHub Copilot",
               "Gemini",
               "Antigravity",
-              "SonarQube",
-              "Veracode",
               "Spock",
               "Karate",
               "ArchUnit",
-              "GitHub Actions",
-              "Jenkins",
-              "Azure DevOps",
+              "SonarQube",
+              "Veracode",
+              "OAuth2",
               "Docker",
               "Kubernetes",
-              "Splunk",
-              "Dynatrace",
-              "Swagger/OpenAPI",
-              "OAuth2",
-              "JWT",
-              "Gradle",
-              "Mockito"
+              "Jenkins",
+              "GitHub Actions",
+              "Dynatrace"
             ]
           },
           {
@@ -685,34 +640,24 @@ const resources = {
             logo: "/exp/imagemaker.jpeg",
             industry: "Banca",
             achievements: [
-              "Evalué mediante PoCs los servicios de IA de AWS, GCP, Azure y OCI (OCR y extracción de documentos) para automatizar el análisis legal de documentos de clientes pyme de Banco de Chile.",
-              "Automaticé la recomendación de productos a partir de documentos legales con servicios de IA de AWS integrados en Java, y reduje el análisis de 48 horas a 3 segundos.",
-              "Desarrollé microservicios Java/Spring Boot con shift-left testing y despliegues CI/CD."
+              "Evalué en una PoC el OCR de AWS, Adobe PDF Services y OCI para leer los estatutos de clientes PYME de Banco de Chile; al final bastó con PDFBox.",
+              "Desarrollé en Java/Spring Boot el microservicio de facultades del onboarding de cuentas PYME: extraía el texto del estatuto, lo guardaba en base de datos y detectaba sus cláusulas legales contra un catálogo de más de 70 facultades.",
+              "Participé en el diseño y lo construí con shift-left testing y CI/CD, y la revisión pasó de ~48 h manuales a una respuesta automática en < 3 s."
             ],
             stack: [
               "Java",
               "Spring Boot",
-              "JPA/Hibernate",
               "Oracle DB",
-              "Python",
-              "FastAPI",
               "GitHub Copilot",
+              "JUnit",
               "SonarQube",
               "Veracode",
-              "JUnit",
-              "Mockito",
-              "Bamboo",
-              "Bitbucket",
-              "AWS",
+              "OAuth2",
               "Docker",
               "Kubernetes",
-              "Splunk",
-              "Dynatrace",
-              "Elasticsearch",
-              "Swagger/OpenAPI",
-              "OAuth2",
-              "JWT",
-              "Maven"
+              "Bamboo",
+              "AWS",
+              "Dynatrace"
             ]
           },
           {
@@ -723,26 +668,24 @@ const resources = {
             logo: "/exp/falabella.jpeg",
             industry: "RRHH",
             achievements: [
-              "Lideré la migración del sistema de asistencia corporativo (más de 50.000 empleados en LATAM), desacoplando sus datos del legacy e integrándolo con el SaaS de un proveedor externo.",
-              "Analicé el legacy para identificar dependencias y definir la estrategia de desacople de datos, garantizando la continuidad del servicio durante la migración.",
-              "Diseñé la integración con arquitectura hexagonal, DDD y Event-Driven (Kafka, GCP Pub/Sub) para sincronizar de forma asíncrona los datos de empleados y sus planificaciones."
+              "Levanté el sistema de asistencia legado de todo Grupo Falabella, diseñé la solución y lideré al equipo que la construyó en Node.js/TypeScript.",
+              "Diseñé una API de asistencia con contratos estables, una capa por proveedor y eventos en GCP Pub/Sub y Kafka, integrada con el maestro de empleados, la nómina, las mallas de turno y el gestor documental.",
+              "Diseñé la solución para convivir con el legado durante la migración por olas, sin detener el proceso de asistencia: la primera ola llegó a ~23.700 colaboradores en Chile, Perú y Colombia."
             ],
             stack: [
-              "Java",
-              "Spring Boot",
+              "Node.js",
+              "TypeScript",
               "PL/SQL",
               "Oracle DB",
-              "Apache Kafka",
-              "GCP",
-              "Pub/Sub",
-              "Swagger/OpenAPI",
               "GitHub Copilot",
               "SonarQube",
-              "GitLab",
+              "OAuth2",
               "Docker",
               "Kubernetes",
-              "OAuth2",
-              "JWT"
+              "GitLab",
+              "GCP",
+              "Pub/Sub",
+              "Apache Kafka"
             ]
           },
           {
@@ -753,30 +696,20 @@ const resources = {
             logo: "/exp/neurogenesis.jpeg",
             industry: "IA",
             achievements: [
-              "Construí, con un pipeline de curación de imágenes y vídeos crudos, un dataset propio de peces ornamentales para el sistema de visión artificial, ya que no existía ninguno público.",
-              "Desarrollé un clasificador CNN de 30 especies con un 92% de precisión, validado en piloto.",
-              "Prototipé el entrenamiento y la inferencia en AWS (SageMaker, Rekognition) para evaluar el paso a producción.",
-              "Dirigí 7 proyectos de IA y DevOps desarrollados por más de 50 alumnos de máster, definiendo las directrices técnicas y supervisando la ejecución."
+              "Construí desde cero en AWS un pipeline de curado de datos para visión artificial que convertía vídeos e imágenes en bruto en un dataset etiquetado: detección de objetos con Rekognition y recorte automático con OpenCV a partir de sus bounding boxes.",
+              "Diseñé, entrené y evalué en SageMaker un modelo CNN de clasificación multiclase, que alcanzó un 93,6 % de accuracy sobre 50 clases, y probé su inferencia.",
+              "Preparé y supervisé 7 proyectos de IA, DevOps y otras áreas que Neurogenesis aportaba como trabajos de fin de máster en INESDI (antes Three Points): redacté las fichas con contexto y objetivos, organicé las tareas en Kanban y revisé las entregas de unos 30 alumnos."
             ],
             stack: [
               "Python",
               "PyTorch",
               "TensorFlow",
-              "Keras",
               "OpenCV",
-              "Hugging Face",
               "Scikit-Learn",
-              "NumPy",
-              "Pandas",
-              "Matplotlib",
-              "Seaborn",
-              "SciPy",
+              "GitHub Copilot",
               "AWS",
               "SageMaker",
-              "Rekognition",
-              "Jupyter Notebook",
-              "Raspberry Pi Pico",
-              "MicroPython"
+              "Rekognition"
             ]
           },
           {
@@ -785,27 +718,22 @@ const resources = {
             period: "2019 - 2021",
             location: "Chile",
             logo: "/exp/nttdata.jpeg",
-            industry: "Banca",
+            industry: "Pagos",
             achievements: [
-              "Desarrollé en equipo el sistema transaccional de anulaciones de Webpay para Transbank (Java/Spring Boot), con más de 1 millón de operaciones diarias.",
-              "Reduje cerca de un 50% las vulnerabilidades críticas aplicando OWASP y PCI-DSS, con análisis de código seguro (Fortify, Kiuwan) antes de cada entrega.",
-              "Participé en la migración de monolitos a microservicios y me consolidé como referente técnico del sistema hasta el cierre del proyecto."
+              "Desarrollé en Java/Spring Boot funcionalidades del sistema de anulaciones de Webpay para Transbank, un servicio crítico de pagos sujeto a PCI-DSS.",
+              "Incorporé el análisis de código seguro con Fortify y Kiuwan, según OWASP y PCI-DSS, como paso fijo antes de cada entrega, y reduje en ~50 % las vulnerabilidades críticas.",
+              "Participé en la migración del monolito a microservicios y fui el referente técnico del sistema."
             ],
             stack: [
               "Java",
               "Spring Boot",
               "Spring Batch",
-              "JPA/Hibernate",
-              "JUnit",
-              "Mockito",
               "Oracle DB",
-              "Swagger/OpenAPI",
-              "JWT",
+              "JUnit",
               "SonarQube",
               "Fortify",
               "Kiuwan",
-              "GitLab",
-              "Maven"
+              "GitLab"
             ]
           },
           {
@@ -816,7 +744,7 @@ const resources = {
             logo: "/exp/falabella.jpeg",
             industry: "RRHH",
             achievements: [
-              "Desarrollé nuevos módulos y mejoras para el Sistema de Personal y Remuneraciones corporativo, usado por más de 50.000 empleados.",
+              "Desarrollé nuevos módulos y mejoras para el Sistema de Personal y Remuneraciones corporativo de Grupo Falabella.",
               "Integré aplicaciones internas de RRHH con otros sistemas corporativos para unificar la operativa.",
               "Levanté requerimientos con usuarios de negocio y los traduje en especificaciones y desarrollos."
             ],
@@ -824,7 +752,6 @@ const resources = {
               "Java",
               "Oracle DB",
               "PL/SQL",
-              "SVN",
               "Shell Script",
               "Control-M",
               "Apache Tomcat"
@@ -838,16 +765,15 @@ const resources = {
             logo: "/exp/nttdata.jpeg",
             industry: "Telecom",
             achievements: [
-              "Desarrollé componentes backend para proyectos de telecomunicaciones de gran escala.",
-              "Participé en la migración de servicios del portal privado de clientes de Movistar Chile, de alto tráfico y disponible 24/7, sin cortes de servicio.",
-              "Desarrollé funcionalidades de autoservicio para que los clientes resolvieran trámites en línea, reduciendo la carga de los canales de atención."
+              "Desarrollé en Java portlets del portal privado de clientes de Movistar Chile, de alto tráfico y disponible 24/7, desde la integración con el backend hasta la capa web.",
+              "Participé en la migración de los servicios del portal con dos clústeres en paralelo, trasladando el tráfico de forma gradual del sistema antiguo al nuevo.",
+              "Desarrollé funcionalidades de autoservicio para que los clientes resolvieran en el portal trámites que antes requerían una llamada o una solicitud."
             ],
             stack: [
               "Java",
               "Oracle DB",
               "IBM WebSphere",
               "Oracle WebLogic",
-              "SVN",
               "SonarQube"
             ]
           }
