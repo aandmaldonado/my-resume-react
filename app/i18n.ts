@@ -27,7 +27,7 @@ const resources = {
       },
       about: {
         title: "About",
-        intro: "I started as a software engineer in Chile, and over {{years}} years I have worked across telecommunications, HR, legal, AI and robotics, banking and payments. That mix taught me to understand the business before touching the code. I now live in Gandía and modernize critical systems, leading teams and using AI where it really adds up.",
+        intro: "I started as a software engineer in Chile, and over {{years}} years I have worked across telecommunications, HR, AI, banking and payments. That mix taught me to understand the business before touching the code. I now live in Gandía and modernize critical systems, leading teams and using AI where it really adds up.",
         languages: ["Spanish · native", "English · B2"],
         cards: [
           {
@@ -557,7 +557,7 @@ const resources = {
         contact: "Contacto",
       },
       hero: {
-        status: "Disponible · Remoto o relocation",
+        status: "Disponible · Remoto o reubicación",
         headline: "Senior Backend Engineer & Tech Lead",
         chips: ["Java", "Spring Boot", "Arquitectura Hexagonal", "Domain-Driven Design", "Spec-Driven Development"],
         lead: "Llevo sistemas críticos del legacy a plataformas modernas y escalables. Alineo negocio y tecnología, y aplico IA donde aporta valor real para que el equipo entregue más y mejor.",
@@ -569,7 +569,7 @@ const resources = {
       },
       about: {
         title: "Sobre mí",
-        intro: "Empecé como ingeniero de software en Chile y en {{years}} años he pasado por telecomunicaciones, RRHH, legal, IA y robótica, banca y pagos. Esa mezcla me enseñó a entender el negocio antes de tocar el código. Hoy vivo en Gandía y me dedico a modernizar sistemas críticos, liderando equipos y usando la IA donde de verdad suma.",
+        intro: "Empecé como ingeniero de software en Chile y en {{years}} años he pasado por telecomunicaciones, RRHH, IA, banca y pagos. Esa mezcla me enseñó a entender el negocio antes de tocar el código. Hoy vivo en Gandía y me dedico a modernizar sistemas críticos, liderando equipos y usando la IA donde de verdad suma.",
         languages: ["Español · nativo", "Inglés · B2"],
         cards: [
           {
