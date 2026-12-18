@@ -416,13 +416,12 @@ const resources = {
       skills: {
         title: "Stack",
         groups: [
-          { title: "APIs", items: ["REST", "OpenAPI/Swagger"] },
           { title: "Services", items: ["Java", "Spring Boot", "Python"] },
           { title: "Development with AI", items: ["GitHub Copilot", "Cursor", "Gemini", "Antigravity"] },
           { title: "Data", items: ["Oracle", "PostgreSQL", "MongoDB"] },
-          { title: "Quality", items: ["JUnit", "Mockito", "Spock", "Karate", "ArchUnit", "SonarQube"] },
-          { title: "Security", items: ["Fortify", "Kiuwan", "Veracode"] },
-          { title: "DevOps", items: ["Docker", "Kubernetes", "Jenkins", "GitHub Actions"] },
+          { title: "Quality", items: ["JUnit", "Spock", "Karate", "ArchUnit", "SonarQube"] },
+          { title: "Security", items: ["Fortify", "Kiuwan", "Veracode", "OAuth2"] },
+          { title: "DevOps", items: ["Docker", "Kubernetes", "Jenkins", "GitHub Actions", "Dynatrace"] },
           { title: "Cloud", items: ["AWS", "GCP"] },
         ],
       },
@@ -959,13 +958,12 @@ const resources = {
       skills: {
         title: "Stack",
         groups: [
-          { title: "APIs", items: ["REST", "OpenAPI/Swagger"] },
           { title: "Servicios", items: ["Java", "Spring Boot", "Python"] },
           { title: "Desarrollo con IA", items: ["GitHub Copilot", "Cursor", "Gemini", "Antigravity"] },
           { title: "Datos", items: ["Oracle", "PostgreSQL", "MongoDB"] },
-          { title: "Calidad", items: ["JUnit", "Mockito", "Spock", "Karate", "ArchUnit", "SonarQube"] },
-          { title: "Seguridad", items: ["Fortify", "Kiuwan", "Veracode"] },
-          { title: "DevOps", items: ["Docker", "Kubernetes", "Jenkins", "GitHub Actions"] },
+          { title: "Calidad", items: ["JUnit", "Spock", "Karate", "ArchUnit", "SonarQube"] },
+          { title: "Seguridad", items: ["Fortify", "Kiuwan", "Veracode", "OAuth2"] },
+          { title: "DevOps", items: ["Docker", "Kubernetes", "Jenkins", "GitHub Actions", "Dynatrace"] },
           { title: "Cloud", items: ["AWS", "GCP"] },
         ],
       },
