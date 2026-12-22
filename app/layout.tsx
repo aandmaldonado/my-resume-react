@@ -11,29 +11,27 @@ const baseUrl = process.env.NODE_ENV === 'development'
 
 export const metadata: Metadata = {
   title: {
-    default: 'Alvaro Maldonado | Software Architect, Tech Lead & AI Engineer',
-    template: '%s | Alvaro Maldonado',
+    default: 'Álvaro Maldonado | Senior Backend Engineer & Tech Lead',
+    template: '%s | Álvaro Maldonado',
   },
-  description: 'Software Architect & Tech Lead Hands-On. Conecto visión de negocio y sistemas distribuidos de alta escala con Java, Kafka e IA con propósito.',
+  description: 'Senior Backend Engineer & Tech Lead. Modernizo sistemas críticos con Java, Spring Boot, arquitectura hexagonal y microservicios, usando IA donde aporta valor.',
   keywords: [
-    'Alvaro Maldonado',
-    'Software Architect',
-    'Senior Tech Lead',
-    'AI Engineer',
-    'Solutions Architect',
+    'Álvaro Maldonado',
+    'Senior Backend Engineer',
+    'Tech Lead',
+    'Integration Lead',
+    'Java',
+    'Spring Boot',
+    'Microservices',
     'Domain-Driven Design (DDD)',
-    'Event-Driven Architecture (EDA)',
-    'TDD',
-    'API-First',
+    'Hexagonal Architecture',
+    'Event-Driven Architecture',
     'Apache Kafka',
-    'Java Spring Boot',
-    'MLOps',
-    'Generative AI',
-    'RAG Systems',
-    'Agentic Workflows',
-    'DevSecOps',
+    'GCP Pub/Sub',
+    'API-First',
+    'Legacy Modernization',
     'Spec-Driven Development (SDD)',
-    'Enterprise Software Architecture'
+    'AI-Assisted Development',
   ],
   authors: [
     {
@@ -56,36 +54,23 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Alvaro Maldonado | Software Architect, Tech Lead & AI Engineer',
-    description: 'Software Architect & Tech Lead Hands-On. Conecto visión de negocio y sistemas distribuidos de alta escala con Java, Kafka e IA con propósito.',
+    title: 'Álvaro Maldonado | Senior Backend Engineer & Tech Lead',
+    description: 'Senior Backend Engineer & Tech Lead. Modernizo sistemas críticos con Java, Spring Boot, arquitectura hexagonal y microservicios, usando IA donde aporta valor.',
     url: 'https://almapi.dev',
-    siteName: 'almap[i]',
+    siteName: 'Álvaro Maldonado',
     images: [
       {
         url: '/banner.png',
         width: 1024,
         height: 1024,
-        alt: 'Banner of almap[i] - Portfolio of Alvaro Maldonado.',
+        alt: 'Álvaro Maldonado — Senior Backend Engineer & Tech Lead',
       },
-      {
-        url: '/logo.png',
-        width: 1200,
-        height: 630,
-        alt: 'Logo of almap[i] - Portfolio of Alvaro Maldonado.',
-      }
     ],
-    locale: 'en_US',
+    locale: 'es_ES',
     type: 'website',
   },
   icons: {
-    icon: [
-      { url: '/logo.png', type: 'image/png' },
-      { url: '/logo.png', sizes: 'any' },
-      { url: '/logo.png', sizes: '180x180', type: 'image/png' },
-    ],
-    apple: [
-      { url: '/logo.png', sizes: '180x180', type: 'image/png' },
-    ],
+    icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }],
   },
   metadataBase: new URL(baseUrl),
 }
@@ -98,11 +83,7 @@ export default function RootLayout({
   return (
     <html lang="es" suppressHydrationWarning>
       <head>
-        <link rel="icon" href="/logo.png" type="image/png" />
-        <link rel="apple-touch-icon" href="/logo.png" />
-        <link rel="icon" href="/logo.png" sizes="any" />
-        <link rel="preload" href="/logo.png" as="image" type="image/png" />
-        <link rel="preload" href="/hero/Digital_Wireframe_Brain_Animation.mp4" as="video" type="video/mp4" />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="preconnect" href="https://region1.google-analytics.com" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
       </head>

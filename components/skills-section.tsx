@@ -1,228 +1,110 @@
-"use client";
+"use client"
 
-import { useTranslation } from "react-i18next";
-import {
-  ClipboardList,
-  Monitor,
-  Server,
-  Database,
-  GitBranch,
-  Hammer,
-  TestTube,
-  Workflow,
-  Activity,
-  Cloud,
-  BrainCircuit,
-  Code2,
-  Layout,
-  Heart,
-  Languages,
-} from "lucide-react";
-import GlassCard from "./ui/glass-card";
-import { motion } from "framer-motion";
-import { cn } from "@/lib/utils";
+import Image from "next/image"
+import { useTranslation } from "react-i18next"
+import { motion, useReducedMotion } from "framer-motion"
+import { extractStackIcons, type StackIcon } from "@/lib/stack-icons"
 
-export default function SkillsSection() {
-  const { t } = useTranslation();
+type StackGroup = {
+  title: string
+  items: string[]
+}
 
-  const skillsData = t("skills", { returnObjects: true }) as any;
+function StackMark({ icon }: { icon: StackIcon }) {
+  if (icon.src) {
+    return (
+      <Image
+        src={icon.src}
+        alt=""
+        width={18}
+        height={18}
+        className="h-[18px] w-[18px] object-contain"
+      />
+    )
+  }
 
-  // Mapeo de iconos, colores y categorías por id
-  const skillMeta: Record<
-    string,
-    {
-      icon: any;
-      color: string;
-      bgColor: string;
-      borderColor: string;
-      category: string;
-    }
-  > = {
-    api_design: {
-      icon: Layout,
-      color: "text-blue-400",
-      bgColor: "bg-white/5",
-      borderColor: "border-white/10",
-      category: "backend",
-    },
-    code_review: {
-      icon: Code2,
-      color: "text-purple-400",
-      bgColor: "bg-white/5",
-      borderColor: "border-white/10",
-      category: "backend",
-    },
-    project_management: {
-      icon: ClipboardList,
-      color: "text-pink-400",
-      bgColor: "bg-white/5",
-      borderColor: "border-white/10",
-      category: "soft_skills",
-    },
-    frontend: {
-      icon: Monitor,
-      color: "text-green-400",
-      bgColor: "bg-white/5",
-      borderColor: "border-white/10",
-      category: "frontend",
-    },
-    backend: {
-      icon: Server,
-      color: "text-orange-400",
-      bgColor: "bg-white/5",
-      borderColor: "border-white/10",
-      category: "backend",
-    },
-    database: {
-      icon: Database,
-      color: "text-cyan-400",
-      bgColor: "bg-white/5",
-      borderColor: "border-white/10",
-      category: "backend",
-    },
-    code_management: {
-      icon: GitBranch,
-      color: "text-red-400",
-      bgColor: "bg-white/5",
-      borderColor: "border-white/10",
-      category: "devops",
-    },
-    build_tools: {
-      icon: Hammer,
-      color: "text-yellow-400",
-      bgColor: "bg-white/5",
-      borderColor: "border-white/10",
-      category: "devops",
-    },
-    testing: {
-      icon: TestTube,
-      color: "text-lime-400",
-      bgColor: "bg-white/5",
-      borderColor: "border-white/10",
-      category: "backend",
-    },
-    cicd: {
-      icon: Workflow,
-      color: "text-amber-400",
-      bgColor: "bg-white/5",
-      borderColor: "border-white/10",
-      category: "devops",
-    },
-    monitoring: {
-      icon: Activity,
-      color: "text-teal-400",
-      bgColor: "bg-white/5",
-      borderColor: "border-white/10",
-      category: "devops",
-    },
-    cloud: {
-      icon: Cloud,
-      color: "text-fuchsia-400",
-      bgColor: "bg-white/5",
-      borderColor: "border-white/10",
-      category: "cloud",
-    },
-    ai: {
-      icon: BrainCircuit,
-      color: "text-rose-400",
-      bgColor: "bg-white/5",
-      borderColor: "border-white/10",
-      category: "ai",
-    },
-    soft_skills: {
-      icon: Heart,
-      color: "text-indigo-400",
-      bgColor: "bg-white/5",
-      borderColor: "border-white/10",
-      category: "soft_skills",
-    },
-    languages: {
-      icon: Languages,
-      color: "text-sky-400",
-      bgColor: "bg-white/5",
-      borderColor: "border-white/10",
-      category: "languages",
-    },
-  };
-
-  const skillCategories = Object.keys(skillsData)
-    .filter((id) => skillMeta[id])
-    .map((id) => ({
-      id,
-      icon: skillMeta[id].icon,
-      color: skillMeta[id].color,
-      bgColor: skillMeta[id].bgColor,
-      borderColor: skillMeta[id].borderColor,
-      category: skillMeta[id].category,
-      skills: skillsData[id].skills.split(",").map((s: string) => s.trim()),
-    }));
+  if (!icon.path) return null
 
   return (
-    <section id="skills" className="py-12 sm:py-16 bg-[#030712]">
+    <svg
+      role="img"
+      viewBox="0 0 24 24"
+      xmlns="http://www.w3.org/2000/svg"
+      className="h-[18px] w-[18px]"
+      aria-hidden="true"
+    >
+      <path d={icon.path} fill={icon.hex} />
+    </svg>
+  )
+}
+
+const EASE = [0.2, 0.8, 0.2, 1] as const
+
+export default function SkillsSection() {
+  const { t } = useTranslation()
+  const groups = t("skills.groups", { returnObjects: true }) as StackGroup[]
+  const reduceMotion = useReducedMotion()
+
+  return (
+    <section id="skills" className="scroll-mt-28 bg-[#030712] py-12 sm:py-16">
       <div className="container mx-auto px-4">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8 }}
-          className="max-w-6xl mx-auto"
-        >
-          <h2 className="text-2xl xs:text-3xl sm:text-4xl font-bold text-center mb-12 sm:mb-16 text-white">
-            {t("skills.title").split(" ").length <= 1 ? (
-              t("skills.title")
-            ) : t("skills.title").split(" ").length === 2 ? (
-              <>
-                {t("skills.title").split(" ")[0]}{" "}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-400">
-                  {t("skills.title").split(" ")[1]}
-                </span>
-              </>
-            ) : (
-              <>
-                {t("skills.title").split(" ").slice(0, -2).join(" ")}{" "}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-400">
-                  {t("skills.title").split(" ").slice(-2).join(" ")}
-                </span>
-              </>
-            )}
+        <div className="mx-auto max-w-5xl">
+          <h2 className="mb-12 text-center text-2xl font-bold text-white xs:text-3xl sm:mb-16 sm:text-4xl">
+            {t("skills.title")}
           </h2>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
-            {skillCategories.map((category) => {
-              const IconComponent = category.icon;
-              return (
-                <GlassCard
-                  key={category.id}
-                  className="h-full"
-                >
-                  <div className="flex items-center gap-3 mb-4">
-                    <div
-                      className={cn("w-12 h-12 rounded-lg flex items-center justify-center", category.bgColor)}
-                    >
-                      <IconComponent
-                        className={cn("w-6 h-6", category.color)}
-                      />
-                    </div>
-                    <h3 className="text-xl font-semibold text-white">
-                      {t(`skills.${category.id}.title`)}
-                    </h3>
-                  </div>
-                  <div className="flex flex-wrap gap-2">
-                    {category.skills.map((skill: string, index: number) => (
-                      <span
-                        key={index}
-                        className="flex items-center px-4 py-2 rounded-full shadow-sm cursor-pointer transition-all duration-200 transform hover:scale-105 hover:bg-white/5 bg-[#0A0F1E]/60 border border-white/5 text-gray-300 text-xs sm:text-sm hover:text-white"
-                      >
-                        {skill}
-                      </span>
-                    ))}
-                  </div>
-                </GlassCard>
-              );
-            })}
-          </div>
-        </motion.div>
+          <ul className="flex flex-col gap-3">
+            {groups.map((group, index) => (
+              <motion.li
+                key={group.title}
+                className="rounded-2xl border border-white/10 bg-white/[0.03] px-5 py-4 transition-shadow duration-300 hover:border-blue-400/40 hover:shadow-[0_12px_32px_-18px_rgba(56,189,248,0.55)] sm:px-6"
+                initial={reduceMotion ? false : { opacity: 0, y: 22 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                whileHover={reduceMotion ? undefined : { x: 6 }}
+                viewport={{ once: true, amount: 0.4 }}
+                transition={{
+                  duration: 0.7,
+                  delay: index * 0.09,
+                  ease: EASE,
+                  x: { duration: 0.3, ease: EASE },
+                }}
+              >
+                <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
+                  <h3 className="shrink-0 text-sm font-semibold text-white sm:w-[168px]">
+                    {group.title}
+                  </h3>
+                  <ul className="flex flex-wrap items-center gap-x-5 gap-y-2.5">
+                    {group.items.map((item, itemIndex) => {
+                      const icon = extractStackIcons([item])[0]
+                      return (
+                        <motion.li
+                          key={item}
+                          className="group inline-flex items-center gap-2 text-sm text-slate-200"
+                          initial={reduceMotion ? false : { opacity: 0, scale: 0.85 }}
+                          whileInView={{ opacity: 1, scale: 1 }}
+                          viewport={{ once: true, amount: 0.6 }}
+                          transition={{
+                            duration: 0.4,
+                            delay: 0.15 + index * 0.09 + itemIndex * 0.045,
+                            ease: EASE,
+                          }}
+                        >
+                          {icon && (
+                            <span className="inline-flex transition-transform duration-200 ease-[cubic-bezier(0.2,0.8,0.2,1)] group-hover:scale-[1.15] group-hover:-rotate-[4deg]">
+                              <StackMark icon={icon} />
+                            </span>
+                          )}
+                          {item}
+                        </motion.li>
+                      )
+                    })}
+                  </ul>
+                </div>
+              </motion.li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
-  );
+  )
 }
