@@ -345,6 +345,19 @@ const resources = {
         proves: "What I bring",
         projects: [
           {
+            id: "bci-core-tarjetas",
+            title: "Card processor migration",
+            subtitle: "BCI",
+            sector: "Banking",
+            year: "2024–present",
+            icon: "credit-card",
+            challenge: "BCI was replacing the processor of its credit cards to guarantee operational continuity and modernize the integration, for individual, corporate and SME clients on app and web.",
+            solution: "I went through the end-to-end analysis and design and built endpoints in Java microservices with DDD and hexagonal architecture —internal libraries, business layer and orchestrators—, focusing on critical credit card origination and payment flows (domestic, international and installment debt). On my own initiative I set up a specification-driven development flow with AI, which made my deliveries about 30% faster.",
+            proves: "I integrate critical third-party systems without the change leaking to the rest, and I use AI inside the development process itself.",
+            metric: "More than 150 features and 17 channels migrated to the new processor",
+            flow: ["App and web", "Existing BFFs", "Orchestrators", "Business layer", "Internal libraries", "New vendor API"]
+          },
+          {
             id: "facultades",
             title: "Motor de Facultades",
             subtitle: "Banco de Chile",
@@ -371,17 +384,17 @@ const resources = {
             flow: ["Legacy system", "Current-system survey", "Hexagonal design and a layer per vendor", "Events on GCP Pub/Sub and Kafka", "Built by the team", "Migration in waves, in parallel"]
           },
           {
-            id: "bci-core-tarjetas",
-            title: "Card processor migration",
-            subtitle: "BCI",
-            sector: "Banking",
-            year: "2024–present",
-            icon: "credit-card",
-            challenge: "BCI was replacing the processor of its credit cards to guarantee operational continuity and modernize the integration, for individual, corporate and SME clients on app and web.",
-            solution: "I went through the end-to-end analysis and design and built endpoints in Java microservices with DDD and hexagonal architecture —internal libraries, business layer and orchestrators—, focusing on critical credit card origination and payment flows (domestic, international and installment debt). On my own initiative I set up a specification-driven development flow with AI, which made my deliveries about 30% faster.",
-            proves: "I integrate critical third-party systems without the change leaking to the rest, and I use AI inside the development process itself.",
-            metric: "More than 150 features and 17 channels migrated to the new processor",
-            flow: ["App and web", "Existing BFFs", "Orchestrators", "Business layer", "Internal libraries", "New vendor API"]
+            id: "acuamattic",
+            title: "AcuaMattic",
+            subtitle: "Neurogenesis IA Technologies",
+            sector: "AI",
+            year: "2021",
+            icon: "brain",
+            challenge: "Identify aquarium fish species with computer vision when no suitable public dataset existed: it had to be built from scratch from videos and images.",
+            solution: "I built the curation pipelines on AWS that turned the collected videos and images into a labeled dataset: MediaConvert preprocessed the videos, Rekognition detected the fish, and OpenCV cropped the frames from their bounding boxes. Then I designed, trained and evaluated the CNN model in SageMaker and tested its inference.",
+            proves: "I cover an applied AI project end to end: from the raw data to the evaluated model.",
+            metric: "93.6% accuracy across 50 species",
+            flow: ["Fish videos and images", "Upload to S3", "Preprocessing with MediaConvert", "Detection with Rekognition", "Cropping with OpenCV", "Evaluated CNN model"]
           },
           {
             id: "transbank",
@@ -395,19 +408,6 @@ const resources = {
             proves: "I modernize regulated, high-volume systems, and I put security into the process instead of leaving it for the end.",
             metric: "~50% fewer critical vulnerabilities in Fortify and Kiuwan",
             flow: ["Monolith", "Voids microservices", "Secure code analysis", "Production"]
-          },
-          {
-            id: "acuamattic",
-            title: "AcuaMattic",
-            subtitle: "Neurogenesis IA Technologies",
-            sector: "AI",
-            year: "2021",
-            icon: "brain",
-            challenge: "Identify aquarium fish species with computer vision when no suitable public dataset existed: it had to be built from scratch from videos and images.",
-            solution: "I built the curation pipelines on AWS that turned the collected videos and images into a labeled dataset: MediaConvert preprocessed the videos, Rekognition detected the fish, and OpenCV cropped the frames from their bounding boxes. Then I designed, trained and evaluated the CNN model in SageMaker and tested its inference.",
-            proves: "I cover an applied AI project end to end: from the raw data to the evaluated model.",
-            metric: "93.6% accuracy across 50 species",
-            flow: ["Fish videos and images", "Upload to S3", "Preprocessing with MediaConvert", "Detection with Rekognition", "Cropping with OpenCV", "Evaluated CNN model"]
           }
         ]
       },
@@ -885,6 +885,19 @@ const resources = {
         proves: "Lo que aporto",
         projects: [
           {
+            id: "bci-core-tarjetas",
+            title: "Migración de la procesadora de tarjetas",
+            subtitle: "BCI",
+            sector: "Banca",
+            year: "2024–hoy",
+            icon: "credit-card",
+            challenge: "BCI sustituía la procesadora de sus tarjetas de crédito para garantizar la continuidad operativa y modernizar la integración, para clientes personas, empresas y PYME en app y web.",
+            solution: "Pasé por el análisis y el diseño de punta a punta y construí endpoints en microservicios Java con DDD y arquitectura hexagonal —librerías internas, capa de negocio y orquestadores—, con foco en los flujos críticos de originación y pagos de tarjetas de crédito (nacional, internacional y deuda en cuotas). Por iniciativa propia monté un flujo de desarrollo guiado por especificaciones con IA, que hizo mis entregas un ~30 % más rápidas.",
+            proves: "Integro sistemas críticos de terceros sin que el cambio se filtre al resto, y uso la IA dentro del propio proceso de desarrollo.",
+            metric: "Más de 150 funcionalidades y 17 canales migrados a la nueva procesadora",
+            flow: ["App y web", "BFF existentes", "Orquestadores", "Capa de negocio", "Librerías internas", "API del nuevo proveedor"]
+          },
+          {
             id: "facultades",
             title: "Motor de Facultades",
             subtitle: "Banco de Chile",
@@ -911,17 +924,17 @@ const resources = {
             flow: ["Sistema legado", "Levantamiento del sistema actual", "Diseño hexagonal y capa por proveedor", "Eventos en GCP Pub/Sub y Kafka", "Construcción del equipo", "Migración por olas, en paralelo"]
           },
           {
-            id: "bci-core-tarjetas",
-            title: "Migración de la procesadora de tarjetas",
-            subtitle: "BCI",
-            sector: "Banca",
-            year: "2024–hoy",
-            icon: "credit-card",
-            challenge: "BCI sustituía la procesadora de sus tarjetas de crédito para garantizar la continuidad operativa y modernizar la integración, para clientes personas, empresas y PYME en app y web.",
-            solution: "Pasé por el análisis y el diseño de punta a punta y construí endpoints en microservicios Java con DDD y arquitectura hexagonal —librerías internas, capa de negocio y orquestadores—, con foco en los flujos críticos de originación y pagos de tarjetas de crédito (nacional, internacional y deuda en cuotas). Por iniciativa propia monté un flujo de desarrollo guiado por especificaciones con IA, que hizo mis entregas un ~30 % más rápidas.",
-            proves: "Integro sistemas críticos de terceros sin que el cambio se filtre al resto, y uso la IA dentro del propio proceso de desarrollo.",
-            metric: "Más de 150 funcionalidades y 17 canales migrados a la nueva procesadora",
-            flow: ["App y web", "BFF existentes", "Orquestadores", "Capa de negocio", "Librerías internas", "API del nuevo proveedor"]
+            id: "acuamattic",
+            title: "AcuaMattic",
+            subtitle: "Neurogenesis IA Technologies",
+            sector: "IA",
+            year: "2021",
+            icon: "brain",
+            challenge: "Identificar especies de peces de acuario con visión artificial cuando no existía un dataset público adecuado: había que construirlo desde cero a partir de vídeos e imágenes.",
+            solution: "Creé en AWS los pipelines de curado que convertían los vídeos e imágenes recolectados en un dataset etiquetado: MediaConvert preprocesaba los vídeos, Rekognition detectaba los peces y OpenCV recortaba los frames a partir de sus bounding boxes. Después diseñé, entrené y evalué en SageMaker el modelo CNN y probé su inferencia.",
+            proves: "Cubro un proyecto de IA aplicada de principio a fin: de los datos en bruto al modelo evaluado.",
+            metric: "93,6 % de accuracy sobre 50 especies",
+            flow: ["Vídeos e imágenes de peces", "Carga en S3", "Preprocesado con MediaConvert", "Detección con Rekognition", "Recorte con OpenCV", "Modelo CNN evaluado"]
           },
           {
             id: "transbank",
@@ -935,19 +948,6 @@ const resources = {
             proves: "Modernizo sistemas regulados y de alto volumen, y meto la seguridad en el proceso en lugar de dejarla para el final.",
             metric: "~50 % menos de vulnerabilidades críticas en Fortify y Kiuwan",
             flow: ["Monolito", "Microservicios de anulaciones", "Análisis de código seguro", "Producción"]
-          },
-          {
-            id: "acuamattic",
-            title: "AcuaMattic",
-            subtitle: "Neurogenesis IA Technologies",
-            sector: "IA",
-            year: "2021",
-            icon: "brain",
-            challenge: "Identificar especies de peces de acuario con visión artificial cuando no existía un dataset público adecuado: había que construirlo desde cero a partir de vídeos e imágenes.",
-            solution: "Creé en AWS los pipelines de curado que convertían los vídeos e imágenes recolectados en un dataset etiquetado: MediaConvert preprocesaba los vídeos, Rekognition detectaba los peces y OpenCV recortaba los frames a partir de sus bounding boxes. Después diseñé, entrené y evalué en SageMaker el modelo CNN y probé su inferencia.",
-            proves: "Cubro un proyecto de IA aplicada de principio a fin: de los datos en bruto al modelo evaluado.",
-            metric: "93,6 % de accuracy sobre 50 especies",
-            flow: ["Vídeos e imágenes de peces", "Carga en S3", "Preprocesado con MediaConvert", "Detección con Rekognition", "Recorte con OpenCV", "Modelo CNN evaluado"]
           }
         ]
       },
