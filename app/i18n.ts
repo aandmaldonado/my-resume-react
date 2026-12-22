@@ -352,7 +352,7 @@ const resources = {
             year: "2023",
             icon: "scale",
             challenge: "One of the modules in the account onboarding for SME clients. To know which powers each client had, that is, which operations they could do with the bank (from opening checking accounts to operating in foreign trade), the bank reviewed their bylaws manually: about 48 hours per client.",
-            solution: "A proof of concept compared the OCR of AWS, Adobe and OCI, but in the end PDFBox was enough. I took part in the design and developed the microservice in Java with Spring Boot: it extracted the bylaws text, detected its legal clauses against a catalog in the database and returned the associated powers, from more than 70 banking operations. Each run was traced.",
+            solution: "A proof of concept benchmarked AWS, Adobe and OCI OCR services, and text extraction was ultimately solved with Apache PDFBox, avoiding paid license costs. I took part in the design and developed the microservice in Java with Spring Boot: it extracted the bylaws text, detected its legal clauses against a catalog in the database and returned the associated powers, from more than 70 banking operations. Each run was traced.",
             proves: "I can take a business problem through to a backend service, comparing options before choosing the technology.",
             metric: "~48 h of manual review → < 3 s of automatic response",
             flow: ["SME client documentation", "PoC: AWS, Adobe and OCI", "PDF reading with PDFBox", "Java microservice", "Detected legal clauses", "The client's powers"]
@@ -365,10 +365,10 @@ const resources = {
             year: "2022–2023",
             icon: "clock",
             challenge: "Grupo Falabella's attendance system was an on-premise legacy system that payroll and the document manager depended on. Punches reached the central system in hourly loads, with a nightly consolidation in case one was missed, and store managers reported queues at clock-in.",
-            solution: "I mapped the current system across the whole group, designed the solution and led the team that built it: an attendance API with stable contracts, a layer per vendor and events on GCP Pub/Sub, integrated with payroll, shift schedules and the document manager. The migration was planned in waves, in parallel with the legacy system, and when the vendor pulled out, the change stayed confined to its layer.",
+            solution: "I mapped the current system across the whole group, designed the solution and led the team that built it: an attendance API with stable contracts, a layer per vendor and events on GCP Pub/Sub and Kafka, integrated with payroll, shift schedules and the document manager. The migration was planned in waves, in parallel with the legacy system, and when the vendor pulled out, the change stayed confined to its layer.",
             proves: "I can make sense of a legacy system full of dependencies and design how to migrate it without interrupting operations.",
             metric: "~23,700 employees in Chile, Peru and Colombia, without stopping the attendance process",
-            flow: ["Legacy system", "Current-system survey", "Hexagonal design and a layer per vendor", "Events on GCP Pub/Sub", "Built by the team", "Migration in waves, in parallel"]
+            flow: ["Legacy system", "Current-system survey", "Hexagonal design and a layer per vendor", "Events on GCP Pub/Sub and Kafka", "Built by the team", "Migration in waves, in parallel"]
           },
           {
             id: "bci-core-tarjetas",
@@ -378,7 +378,7 @@ const resources = {
             year: "2024–present",
             icon: "credit-card",
             challenge: "BCI was replacing the processor of its credit cards to guarantee operational continuity and modernize the integration, for individual, corporate and SME clients on app and web.",
-            solution: "I went through the end-to-end analysis and design and through the layers that consume the new vendor's API: internal libraries, the business layer and orchestrators, which is where I focused at the end. We built them as Java microservices with DDD and hexagonal architecture. On my own initiative I set up a specification-driven development flow with AI, which made my deliveries about 30% faster.",
+            solution: "I went through the end-to-end analysis and design and built endpoints in Java microservices with DDD and hexagonal architecture —internal libraries, business layer and orchestrators—, focusing on critical credit card origination and payment flows (domestic, international and installment debt). On my own initiative I set up a specification-driven development flow with AI, which made my deliveries about 30% faster.",
             proves: "I integrate critical third-party systems without the change leaking to the rest, and I use AI inside the development process itself.",
             metric: "More than 150 features and 17 channels migrated to the new processor",
             flow: ["App and web", "Existing BFFs", "Orchestrators", "Business layer", "Internal libraries", "New vendor API"]
@@ -391,7 +391,7 @@ const resources = {
             year: "2019–2021",
             icon: "banknote",
             challenge: "Webpay voids went through a critical monolithic system that had to comply with PCI. It had to be modernized without putting payments at risk.",
-            solution: "Inside the team I developed the voids system and took part in the move from the monolith to microservices, until I became the technical reference for the system. With no pipeline in place, secure code analysis with Fortify and Kiuwan, according to OWASP and PCI-DSS, became a fixed step before every delivery.",
+            solution: "I developed the voids system and took part in the move from the monolith to microservices, until I became the technical reference for the system. With no pipeline in place, I introduced secure code analysis with Fortify and Kiuwan, according to OWASP and PCI-DSS, as a fixed step before every delivery.",
             proves: "I modernize regulated, high-volume systems, and I put security into the process instead of leaving it for the end.",
             metric: "~50% fewer critical vulnerabilities in Fortify and Kiuwan",
             flow: ["Monolith", "Voids microservices", "Secure code analysis", "Production"]
@@ -404,10 +404,10 @@ const resources = {
             year: "2021",
             icon: "brain",
             challenge: "Identify aquarium fish species with computer vision when no suitable public dataset existed: it had to be built from scratch from videos and images.",
-            solution: "I created the curation pipelines on AWS that turned the collected videos and images into a labeled dataset, with S3, MediaConvert and SageMaker to extract, label and crop the frames. Then I designed, trained and evaluated the CNN model and tested its inference.",
+            solution: "I built the curation pipelines on AWS that turned the collected videos and images into a labeled dataset: MediaConvert preprocessed the videos, Rekognition detected the fish, and OpenCV cropped the frames from their bounding boxes. Then I designed, trained and evaluated the CNN model in SageMaker and tested its inference.",
             proves: "I cover an applied AI project end to end: from the raw data to the evaluated model.",
             metric: "93.6% accuracy across 50 species",
-            flow: ["Fish videos and images", "Upload to S3", "Processing with MediaConvert", "Frames labeled in SageMaker", "Curated dataset", "Evaluated CNN model"]
+            flow: ["Fish videos and images", "Upload to S3", "Preprocessing with MediaConvert", "Detection with Rekognition", "Cropping with OpenCV", "Evaluated CNN model"]
           }
         ]
       },
@@ -892,7 +892,7 @@ const resources = {
             year: "2023",
             icon: "scale",
             challenge: "Uno de los módulos del onboarding de cuentas para clientes PYME. Para saber qué facultades tenía cada cliente, es decir, qué operaciones podía hacer con el banco (de contratar cuentas corrientes a operar en comercio exterior), el banco revisaba manualmente su estatuto: unas 48 horas por cliente.",
-            solution: "Una PoC comparó el OCR de AWS, Adobe y OCI, pero al final bastó con PDFBox. Participé en el diseño y desarrollé el microservicio en Java con Spring Boot: extraía el texto del estatuto, detectaba sus cláusulas legales contra un catálogo en base de datos y devolvía las facultades asociadas, de entre más de 70 operaciones bancarias. Cada procesamiento quedaba trazado.",
+            solution: "Una PoC comparó el OCR de AWS, Adobe y OCI, y finalmente se resolvió la extracción con Apache PDFBox evitando costes de licencias. Participé en el diseño y desarrollé el microservicio en Java con Spring Boot: extraía el texto del estatuto, detectaba sus cláusulas legales contra un catálogo en base de datos y devolvía las facultades asociadas, de entre más de 70 operaciones bancarias. Cada procesamiento quedaba trazado.",
             proves: "Sé llevar un problema de negocio a un servicio backend, comparando opciones antes de elegir la tecnología.",
             metric: "~48 h de revisión manual → < 3 s de respuesta automática",
             flow: ["Documentación del cliente PYME", "PoC: AWS, Adobe y OCI", "Lectura del PDF con PDFBox", "Microservicio Java", "Cláusulas legales detectadas", "Facultades del cliente"]
@@ -905,10 +905,10 @@ const resources = {
             year: "2022–2023",
             icon: "clock",
             challenge: "El sistema de asistencia de Grupo Falabella era un legado on-premise del que dependían la nómina y el gestor documental. Las marcas llegaban al sistema central en cargas cada hora, con un consolidado nocturno por si se perdía alguna, y los jefes de tienda reportaban filas al marcar.",
-            solution: "Hice el levantamiento del sistema actual en todo el grupo, diseñé la solución y lideré al equipo que la construyó: una API de asistencia con contratos estables, una capa por proveedor y eventos en GCP Pub/Sub, integrada con la nómina, las mallas de turno y el gestor documental. La migración se planificó por olas, en paralelo con el legado, y cuando el proveedor se retiró, el cambio quedó acotado a su capa.",
+            solution: "Hice el levantamiento del sistema actual en todo el grupo, diseñé la solución y lideré al equipo que la construyó: una API de asistencia con contratos estables, una capa por proveedor y eventos en GCP Pub/Sub y Kafka, integrada con la nómina, las mallas de turno y el gestor documental. La migración se planificó por olas, en paralelo con el legado, y cuando el proveedor se retiró, el cambio quedó acotado a su capa.",
             proves: "Sé ordenar un sistema legado lleno de dependencias y diseñar cómo migrarlo sin cortar la operación.",
             metric: "~23.700 colaboradores en Chile, Perú y Colombia, sin detener el proceso de asistencia",
-            flow: ["Sistema legado", "Levantamiento del sistema actual", "Diseño hexagonal y capa por proveedor", "Eventos en GCP Pub/Sub", "Construcción del equipo", "Migración por olas, en paralelo"]
+            flow: ["Sistema legado", "Levantamiento del sistema actual", "Diseño hexagonal y capa por proveedor", "Eventos en GCP Pub/Sub y Kafka", "Construcción del equipo", "Migración por olas, en paralelo"]
           },
           {
             id: "bci-core-tarjetas",
@@ -918,7 +918,7 @@ const resources = {
             year: "2024–hoy",
             icon: "credit-card",
             challenge: "BCI sustituía la procesadora de sus tarjetas de crédito para garantizar la continuidad operativa y modernizar la integración, para clientes personas, empresas y PYME en app y web.",
-            solution: "Pasé por el análisis y el diseño de punta a punta y por las capas que consumen la API del nuevo proveedor: librerías internas, capa de negocio y orquestadores, que es donde me centré al final. Las desarrollamos como microservicios Java con DDD y arquitectura hexagonal. Por iniciativa propia monté un flujo de desarrollo guiado por especificaciones con IA, que hizo mis entregas un ~30 % más rápidas.",
+            solution: "Pasé por el análisis y el diseño de punta a punta y construí endpoints en microservicios Java con DDD y arquitectura hexagonal —librerías internas, capa de negocio y orquestadores—, con foco en los flujos críticos de originación y pagos de tarjetas de crédito (nacional, internacional y deuda en cuotas). Por iniciativa propia monté un flujo de desarrollo guiado por especificaciones con IA, que hizo mis entregas un ~30 % más rápidas.",
             proves: "Integro sistemas críticos de terceros sin que el cambio se filtre al resto, y uso la IA dentro del propio proceso de desarrollo.",
             metric: "Más de 150 funcionalidades y 17 canales migrados a la nueva procesadora",
             flow: ["App y web", "BFF existentes", "Orquestadores", "Capa de negocio", "Librerías internas", "API del nuevo proveedor"]
@@ -931,7 +931,7 @@ const resources = {
             year: "2019–2021",
             icon: "banknote",
             challenge: "Las anulaciones de Webpay pasaban por un sistema monolítico crítico que debía cumplir PCI. Había que modernizarlo sin poner en riesgo los pagos.",
-            solution: "Dentro del equipo desarrollé el sistema de anulaciones y participé en el paso del monolito a microservicios, hasta convertirme en el referente técnico del sistema. Como no había pipeline, el análisis de código seguro con Fortify y Kiuwan, según OWASP y PCI-DSS, pasó a ser un paso fijo antes de cada entrega.",
+            solution: "Desarrollé el sistema de anulaciones y participé en el paso del monolito a microservicios, hasta convertirme en el referente técnico del sistema. Como no había pipeline, incorporé el análisis de código seguro con Fortify y Kiuwan, según OWASP y PCI-DSS, como paso fijo antes de cada entrega.",
             proves: "Modernizo sistemas regulados y de alto volumen, y meto la seguridad en el proceso en lugar de dejarla para el final.",
             metric: "~50 % menos de vulnerabilidades críticas en Fortify y Kiuwan",
             flow: ["Monolito", "Microservicios de anulaciones", "Análisis de código seguro", "Producción"]
@@ -944,10 +944,10 @@ const resources = {
             year: "2021",
             icon: "brain",
             challenge: "Identificar especies de peces de acuario con visión artificial cuando no existía un dataset público adecuado: había que construirlo desde cero a partir de vídeos e imágenes.",
-            solution: "Creé en AWS los pipelines de curado que convertían los vídeos e imágenes recolectados en un dataset etiquetado, con S3, MediaConvert y SageMaker para extraer, etiquetar y recortar los frames. Después diseñé, entrené y evalué el modelo CNN y probé su inferencia.",
+            solution: "Creé en AWS los pipelines de curado que convertían los vídeos e imágenes recolectados en un dataset etiquetado: MediaConvert preprocesaba los vídeos, Rekognition detectaba los peces y OpenCV recortaba los frames a partir de sus bounding boxes. Después diseñé, entrené y evalué en SageMaker el modelo CNN y probé su inferencia.",
             proves: "Cubro un proyecto de IA aplicada de principio a fin: de los datos en bruto al modelo evaluado.",
             metric: "93,6 % de accuracy sobre 50 especies",
-            flow: ["Vídeos e imágenes de peces", "Carga en S3", "Procesado con MediaConvert", "Frames etiquetados en SageMaker", "Dataset curado", "Modelo CNN evaluado"]
+            flow: ["Vídeos e imágenes de peces", "Carga en S3", "Preprocesado con MediaConvert", "Detección con Rekognition", "Recorte con OpenCV", "Modelo CNN evaluado"]
           }
         ]
       },
